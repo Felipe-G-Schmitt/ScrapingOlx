@@ -1,15 +1,69 @@
 {
-  "atualizadoEm": "2026-12-03T13:24:31.469Z",
+  "atualizadoEm": "2026-12-04T23:52:57.106Z",
   "totalBuscas": 13,
   "resultados": [
     {
       "modelo": "iPhone 15 128GB",
       "url": "https://www.olx.com.br/celulares/apple/iphone-15/128gb/estado-sc/norte-de-santa-catarina?sp=1",
-      "totalAnuncios": 43,
-      "precoMinimo": 2200,
-      "precoMediano": 2650,
+      "totalAnuncios": 46,
+      "precoMinimo": 2000,
+      "precoMediano": 2600,
       "precoMaximo": 2799,
       "anuncios": [
+        {
+          "id": "1558498440",
+          "titulo": "iPhone 15 128GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-128gb-1558498440",
+          "preco": 2000,
+          "localizacao": "Brusque, Águas Claras",
+          "data": "Hoje, 13:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/394692839200745.webp"
+        },
+        {
+          "id": "1558210616",
+          "titulo": "IPhone 15 rosa 128gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-rosa-128gb-1558210616",
+          "preco": 2000,
+          "localizacao": "Florianópolis, Jardim Atlântico",
+          "data": "Ontem, 14:09",
+          "imagem": "https://img.olx.com.br/thumbs700x500/83/833663357436830.webp"
+        },
+        {
+          "id": "1553770313",
+          "titulo": "iPhone 15 rosa",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-rosa-1553770313",
+          "preco": 2000,
+          "localizacao": "Itajaí, Ressacada",
+          "data": "17 de nov, 16:28",
+          "imagem": "https://img.olx.com.br/thumbs700x500/79/797651949409307.webp"
+        },
+        {
+          "id": "1558033840",
+          "titulo": "iPhone 15 para venda",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-para-venda-1558033840",
+          "preco": 2100,
+          "localizacao": "Itajaí, São Vicente",
+          "data": "2 de dez, 19:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/150607599048014.webp"
+        },
+        {
+          "id": "1556986230",
+          "titulo": "Vendo IPhone 15",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-15-1556986230",
+          "preco": 2100,
+          "localizacao": "Palhoça, Nova Palhoça",
+          "data": "29 de nov, 11:48",
+          "imagem": "https://img.olx.com.br/thumbs700x500/53/532667465727854.webp"
+        },
+        {
+          "id": "1556977707",
+          "titulo": "À Venda IPhone 15",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/venda-iphone-15-1556977707",
+          "preco": 2100,
+          "localizacao": "Palhoça, Nova Palhoça",
+          "data": "29 de nov, 09:38",
+          "imagem": "https://img.olx.com.br/thumbs700x500/25/256605221944643.webp"
+        },
         {
           "id": "1553090502",
           "titulo": "iphone 15 78% bateria",
@@ -47,15 +101,6 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/50/503638463712951.webp"
         },
         {
-          "id": "1557724791",
-          "titulo": "iPhone 15  128GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-128gb-1557724791",
-          "preco": 2400,
-          "localizacao": "Navegantes, Centro",
-          "data": "Ontem, 00:59",
-          "imagem": "https://img.olx.com.br/thumbs700x500/99/994612711596834.webp"
-        },
-        {
           "id": "1551900205",
           "titulo": "IPHONE 15 128GB IMPECÁVEL",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-impecavel-1551900205",
@@ -74,22 +119,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/85/857650222862187.webp"
         },
         {
-          "id": "1558115757",
-          "titulo": "iPhone 15 128GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-128gb-1558115757",
-          "preco": 2500,
-          "localizacao": "Itapema",
-          "data": "Hoje, 07:03",
-          "imagem": "https://img.olx.com.br/thumbs700x500/83/836633474043216.webp"
-        },
-        {
-          "id": "1557587517",
-          "titulo": "iPhone 15",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1557587517",
-          "preco": 2500,
-          "localizacao": "São José, Kobrasol",
-          "data": "1 de dez, 15:44",
-          "imagem": "https://img.olx.com.br/thumbs700x500/62/621679237399682.webp"
+          "id": "1552531650",
+          "titulo": "IPHONE 15 ?",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1552531650",
+          "preco": 2499,
+          "localizacao": "Florianópolis, Tapera da Base",
+          "data": "12 de nov, 23:38",
+          "imagem": "https://img.olx.com.br/thumbs700x500/92/928601102147213.webp"
         },
         {
           "id": "1557210111",
@@ -119,6 +155,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/77/778676342928988.webp"
         },
         {
+          "id": "1558575571",
+          "titulo": "iPhone 15 - 128GB 84%?- De uso pessoal!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-84-de-uso-pessoal-1558575571",
+          "preco": 2599,
+          "localizacao": "Palhoça, Praia do Pontal",
+          "data": "Hoje, 19:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/150674713493160.webp"
+        },
+        {
           "id": "1557540136",
           "titulo": "iPhone 15 128gb super novo",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-super-novo-1557540136",
@@ -128,13 +173,22 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/50/505680833515712.webp"
         },
         {
-          "id": "1550062415",
-          "titulo": "iPhone 15 128 muito bem cuidado todo original",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128-muito-bem-cuidado-todo-original-1550062415",
-          "preco": 2599,
-          "localizacao": "Palhoça, Pachecos",
-          "data": "4 de nov, 10:23",
-          "imagem": "https://img.olx.com.br/thumbs700x500/39/395653227986163.webp"
+          "id": "1558558606",
+          "titulo": "iPhone 15",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1558558606",
+          "preco": 2600,
+          "localizacao": "Palhoça, Bela Vista",
+          "data": "Hoje, 17:44",
+          "imagem": "https://img.olx.com.br/thumbs700x500/74/749616476498629.webp"
+        },
+        {
+          "id": "1558545188",
+          "titulo": "IPHONE 15",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1558545188",
+          "preco": 2600,
+          "localizacao": "São José, Kobrasol",
+          "data": "Hoje, 16:40",
+          "imagem": "https://img.olx.com.br/thumbs700x500/71/716617832287209.webp"
         },
         {
           "id": "1557625173",
@@ -191,6 +245,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/45/450625826872175.webp"
         },
         {
+          "id": "1558168881",
+          "titulo": "iPhone 15 128gb com NF e caixa",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-com-nf-e-caixa-1558168881",
+          "preco": 2650,
+          "localizacao": "Florianópolis, Lagoa da Conceição",
+          "data": "Ontem, 11:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/79/796625834655724.webp"
+        },
+        {
           "id": "1553652017",
           "titulo": "IPhone 15 Original 128Gb - 79% de Saúde da Bateria",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-original-128gb-79-de-saude-da-bateria-1553652017",
@@ -227,13 +290,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/76/764620821651634.webp"
         },
         {
-          "id": "1552531650",
-          "titulo": "IPHONE 15 ?",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1552531650",
-          "preco": 2699,
-          "localizacao": "Florianópolis, Tapera da Base",
-          "data": "12 de nov, 23:38",
-          "imagem": "https://img.olx.com.br/thumbs700x500/92/928601102147213.webp"
+          "id": "1558289021",
+          "titulo": "iPhone 15 garantia Apple 2027",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-garantia-apple-2027-1558289021",
+          "preco": 2700,
+          "localizacao": "Blumenau, Victor Konder",
+          "data": "Ontem, 19:03",
+          "imagem": "https://img.olx.com.br/thumbs700x500/19/190680359646935.webp"
         },
         {
           "id": "1556815867",
@@ -322,7 +385,7 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-1557954389",
           "preco": 2750,
           "localizacao": "Palhoça, Caminho Novo",
-          "data": "Ontem, 14:38",
+          "data": "2 de dez, 14:38",
           "imagem": "https://img.olx.com.br/thumbs700x500/86/862639237294565.webp"
         },
         {
@@ -344,40 +407,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/45/453632468271621.webp"
         },
         {
-          "id": "1514720707",
-          "titulo": "iPhone 15 128gb Usado",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-128gb-usado-1514720707",
-          "preco": 2799,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "1 de dez, 14:17",
-          "imagem": "https://img.olx.com.br/thumbs700x500/59/597640661689622.webp"
-        },
-        {
-          "id": "1554450085",
-          "titulo": "iPhone 15 128gb rosa - perfeito estado!!",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-rosa-perfeito-estado-1554450085",
+          "id": "1558308184",
+          "titulo": "iPhone 15 128gb todo original",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-todo-original-1558308184",
           "preco": 2799,
           "localizacao": "São José, Kobrasol",
-          "data": "19 de nov, 16:35",
-          "imagem": "https://img.olx.com.br/thumbs700x500/90/901605823454424.webp"
-        },
-        {
-          "id": "1540341962",
-          "titulo": "iPhone 15 128gb rosa semi novo em perfeito estado!!",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-rosa-semi-novo-em-perfeito-estado-1540341962",
-          "preco": 2799,
-          "localizacao": "São José, Kobrasol",
-          "data": "16 de nov, 18:05",
-          "imagem": "https://img.olx.com.br/thumbs700x500/47/472630206022622.webp"
-        },
-        {
-          "id": "1546635173",
-          "titulo": "iPhone 15 128gb preto - perfeito estado!!",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-preto-perfeito-estado-1546635173",
-          "preco": 2799,
-          "localizacao": "São José, Kobrasol",
-          "data": "14 de nov, 18:15",
-          "imagem": "https://img.olx.com.br/thumbs700x500/43/432605452046498.webp"
+          "data": "Ontem, 20:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/153605350305657.webp"
         },
         {
           "id": "1533536613",
@@ -385,17 +421,8 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-azul-perfeito-funcionamento-1533536613",
           "preco": 2799,
           "localizacao": "São José, Kobrasol",
-          "data": "7 de nov, 21:36",
+          "data": "Ontem, 20:19",
           "imagem": "https://img.olx.com.br/thumbs700x500/64/642675803089225.webp"
-        },
-        {
-          "id": "1550442578",
-          "titulo": "iPhone 15 128gb Verde - Muito lindo!! Sem detalhes, impecável",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-verde-muito-lindo-sem-detalhes-impecavel-1550442578",
-          "preco": 2799,
-          "localizacao": "Florianópolis, Coqueiros",
-          "data": "5 de nov, 09:40",
-          "imagem": "https://img.olx.com.br/thumbs700x500/28/280648460290900.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
@@ -407,53 +434,17 @@
           "localizacao": "São José, Fazenda Santo Antônio",
           "data": "16 de nov, 06:31",
           "imagem": "https://img.olx.com.br/thumbs700x500/99/995623468602724.webp"
-        },
-        {
-          "id": "1553770313",
-          "titulo": "iPhone 15 rosa",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-rosa-1553770313",
-          "preco": 2000,
-          "localizacao": "Itajaí, Ressacada",
-          "data": "17 de nov, 16:28",
-          "imagem": "https://img.olx.com.br/thumbs700x500/79/797651949409307.webp"
-        },
-        {
-          "id": "1558033840",
-          "titulo": "iPhone 15 para venda",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-para-venda-1558033840",
-          "preco": 2100,
-          "localizacao": "Itajaí, São Vicente",
-          "data": "Ontem, 19:50",
-          "imagem": "https://img.olx.com.br/thumbs700x500/15/150607599048014.webp"
-        },
-        {
-          "id": "1556986230",
-          "titulo": "Vendo IPhone 15",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-15-1556986230",
-          "preco": 2100,
-          "localizacao": "Palhoça, Nova Palhoça",
-          "data": "29 de nov, 11:48",
-          "imagem": "https://img.olx.com.br/thumbs700x500/53/532667465727854.webp"
-        },
-        {
-          "id": "1556977707",
-          "titulo": "À Venda IPhone 15",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/venda-iphone-15-1556977707",
-          "preco": 2100,
-          "localizacao": "Palhoça, Nova Palhoça",
-          "data": "29 de nov, 09:38",
-          "imagem": "https://img.olx.com.br/thumbs700x500/25/256605221944643.webp"
         }
       ],
       "anunciosMaisAntigosQue30Dias": [
         {
-          "id": "1549888734",
-          "titulo": "iPhone 15 128gb zero",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128gb-zero-1549888734",
-          "preco": 2750,
-          "localizacao": "São José, Ipiranga",
-          "data": "3 de nov, 12:24",
-          "imagem": null
+          "id": "1550062415",
+          "titulo": "iPhone 15 128 muito bem cuidado todo original",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-128-muito-bem-cuidado-todo-original-1550062415",
+          "preco": 2599,
+          "localizacao": "Palhoça, Pachecos",
+          "data": "4 de nov, 10:23",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/395653227986163.webp"
         }
       ],
       "anunciosDataNaoReconhecida": []
@@ -461,9 +452,9 @@
     {
       "modelo": "iPhone 15 256GB",
       "url": "https://www.olx.com.br/celulares/apple/iphone-15/256gb/estado-sc/norte-de-santa-catarina?sp=1",
-      "totalAnuncios": 18,
+      "totalAnuncios": 21,
       "precoMinimo": 2500,
-      "precoMediano": 3050,
+      "precoMediano": 3000,
       "precoMaximo": 3600,
       "anuncios": [
         {
@@ -494,6 +485,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/69/690678343445130.webp"
         },
         {
+          "id": "1558170326",
+          "titulo": "iPhone 15 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-256gb-1558170326",
+          "preco": 2700,
+          "localizacao": "São José, Ipiranga",
+          "data": "Ontem, 11:29",
+          "imagem": "https://img.olx.com.br/thumbs700x500/22/220698350866151.webp"
+        },
+        {
           "id": "1553608225",
           "titulo": "iPhone 15 256gb Preto",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-256gb-preto-1553608225",
@@ -501,6 +501,15 @@
           "localizacao": "Balneário Barra do Sul",
           "data": "17 de nov, 07:11",
           "imagem": "https://img.olx.com.br/thumbs700x500/18/186647825341404.webp"
+        },
+        {
+          "id": "1558374884",
+          "titulo": "IPHONE 15 91% 256gb Aceito Cartão",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-91-256gb-aceito-cartao-1558374884",
+          "preco": 2850,
+          "localizacao": "Palhoça, Pagani",
+          "data": "Hoje, 01:23",
+          "imagem": "https://img.olx.com.br/thumbs700x500/38/380604472317525.webp"
         },
         {
           "id": "1557058917",
@@ -526,7 +535,7 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-256gb-todo-original-1557975958",
           "preco": 2999,
           "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 15:43",
+          "data": "2 de dez, 15:43",
           "imagem": "https://img.olx.com.br/thumbs700x500/57/571663113827540.webp"
         },
         {
@@ -553,7 +562,7 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-256g-preto-1557506012",
           "preco": 3100,
           "localizacao": "Criciúma, Centro",
-          "data": "Ontem, 11:03",
+          "data": "Hoje, 11:04",
           "imagem": "https://img.olx.com.br/thumbs700x500/66/664607594646737.webp"
         },
         {
@@ -575,6 +584,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/48/482637709492670.webp"
         },
         {
+          "id": "1556992566",
+          "titulo": "Iphone 15 256GB - EM PERFEITO ESTADO",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-256gb-em-perfeito-estado-1556992566",
+          "preco": 3150,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "29 de nov, 10:32",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/738673582832432.webp"
+        },
+        {
           "id": "1550730350",
           "titulo": "iPhone 15",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-1550730350",
@@ -593,15 +611,6 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/61/615667700091233.webp"
         },
         {
-          "id": "1556992566",
-          "titulo": "Iphone 15 256GB - EM PERFEITO ESTADO",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-256gb-em-perfeito-estado-1556992566",
-          "preco": 3300,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "29 de nov, 10:32",
-          "imagem": "https://img.olx.com.br/thumbs700x500/73/738673582832432.webp"
-        },
-        {
           "id": "1551489088",
           "titulo": "iPhone 15 256gb",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-256gb-1551489088",
@@ -609,6 +618,15 @@
           "localizacao": "Joinville, Bom Retiro",
           "data": "9 de nov, 16:00",
           "imagem": "https://img.olx.com.br/thumbs700x500/48/483615707236065.webp"
+        },
+        {
+          "id": "1558315606",
+          "titulo": "Vendo iPhone 15 256 gb 88%de saúde",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-15-256-gb-88-de-saude-1558315606",
+          "preco": 3500,
+          "localizacao": "Florianópolis, Jardim Atlântico",
+          "data": "Ontem, 21:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/62/628619234394573.webp"
         },
         {
           "id": "1557214028",
@@ -636,66 +654,47 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-256gb-1557796819",
           "preco": 4500,
           "localizacao": "Florianópolis, Santa Mônica",
-          "data": "Ontem, 08:16",
+          "data": "2 de dez, 08:16",
           "imagem": "https://img.olx.com.br/thumbs700x500/65/656686718585395.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [
-        {
-          "id": "1549978046",
-          "titulo": "IPHONE 15",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-1549978046",
-          "preco": 2500,
-          "localizacao": "Palhoça, Centro",
-          "data": "3 de nov, 17:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/26/265614224751184.webp"
-        },
-        {
-          "id": "1550024028",
-          "titulo": "iPhone 15 Black 256GB - Único Dono",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-black-256gb-unico-dono-1550024028",
-          "preco": 2900,
-          "localizacao": "Joinville, Boa Vista",
-          "data": "3 de nov, 20:32",
-          "imagem": "https://img.olx.com.br/thumbs700x500/56/564691105594812.webp"
-        }
-      ],
+      "anunciosMaisAntigosQue30Dias": [],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 15 Pro 128GB",
       "url": "https://www.olx.com.br/celulares/128gb/estado-sc/norte-de-santa-catarina?q=iphone%2015%20pro&sp=1",
-      "totalAnuncios": 17,
-      "precoMinimo": 2800,
-      "precoMediano": 3490,
-      "precoMaximo": 4700,
+      "totalAnuncios": 35,
+      "precoMinimo": 2700,
+      "precoMediano": 3390,
+      "precoMaximo": 4140,
       "anuncios": [
         {
-          "id": "1557579706",
-          "titulo": "iPhone 15 pro 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-1557579706",
-          "preco": 3150,
-          "localizacao": "Itapema",
-          "data": "1 de dez, 15:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/59/597639351514963.webp"
+          "id": "1552161089",
+          "titulo": "iPhone 15 pro 128gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-1552161089",
+          "preco": 2700,
+          "localizacao": "Palhoça, Aririú da Formiga",
+          "data": "11 de nov, 20:26",
+          "imagem": "https://img.olx.com.br/thumbs700x500/90/904601588742361.webp"
         },
         {
-          "id": "1557496821",
-          "titulo": "iPhone 15 Pro Titânio 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-titanio-256gb-1557496821",
-          "preco": 3490,
-          "localizacao": "Florianópolis, Campeche",
-          "data": "1 de dez, 10:26",
-          "imagem": "https://img.olx.com.br/thumbs700x500/10/108633355437983.webp"
+          "id": "1556876960",
+          "titulo": "iPhone 15 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1556876960",
+          "preco": 2950,
+          "localizacao": "Florianópolis, Itacorubi",
+          "data": "28 de nov, 17:58",
+          "imagem": "https://img.olx.com.br/thumbs700x500/83/839607828895488.webp"
         },
         {
-          "id": "1558077195",
-          "titulo": "iPhone 15 Pro 128GB Azul",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-azul-1558077195",
-          "preco": 3490,
-          "localizacao": "Joinville, Aventureiro",
-          "data": "Ontem, 23:40",
-          "imagem": "https://img.olx.com.br/thumbs700x500/57/573624473049684.webp"
+          "id": "1553830033",
+          "titulo": "iPhone 15 Pro",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1553830033",
+          "preco": 2999,
+          "localizacao": "Itajaí, São Vicente",
+          "data": "17 de nov, 19:30",
+          "imagem": "https://img.olx.com.br/thumbs700x500/28/283697226379027.webp"
         },
         {
           "id": "1557880080",
@@ -703,26 +702,8 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1557880080",
           "preco": 3000,
           "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 12:03",
+          "data": "2 de dez, 12:03",
           "imagem": "https://img.olx.com.br/thumbs700x500/19/194623599887905.webp"
-        },
-        {
-          "id": "1557876471",
-          "titulo": "iPhone 15 PRO (256 GB)",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256-gb-1557876471",
-          "preco": 3300,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 11:58",
-          "imagem": "https://img.olx.com.br/thumbs700x500/19/194612597256714.webp"
-        },
-        {
-          "id": "1556513414",
-          "titulo": "IPHONE 15 PRO - 256 GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256-gb-1556513414",
-          "preco": 3900,
-          "localizacao": "Joinville, Centro",
-          "data": "27 de nov, 12:41",
-          "imagem": "https://img.olx.com.br/thumbs700x500/74/745619349154667.webp"
         },
         {
           "id": "1555719605",
@@ -734,49 +715,31 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/59/591612941490062.webp"
         },
         {
-          "id": "1551457726",
-          "titulo": "IPhone 15 Pro 256g",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256g-1551457726",
-          "preco": 2800,
-          "localizacao": "São José, Jardim Cidade de Florianópolis",
-          "data": "9 de nov, 12:12",
-          "imagem": "https://img.olx.com.br/thumbs700x500/79/799618461976300.webp"
+          "id": "1553451994",
+          "titulo": "iPhone 15 Pro 128GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-1553451994",
+          "preco": 3000,
+          "localizacao": "Joinville, Atiradores",
+          "data": "16 de nov, 16:46",
+          "imagem": "https://img.olx.com.br/thumbs700x500/11/116689108774801.webp"
         },
         {
-          "id": "1550592666",
-          "titulo": "Oportunidade - IPhone 15 Pro / 256 GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/oportunidade-iphone-15-pro-256-gb-1550592666",
-          "preco": 3699,
-          "localizacao": "Brusque, Jardim Maluche",
-          "data": "5 de nov, 18:04",
-          "imagem": "https://img.olx.com.br/thumbs700x500/80/808642945264167.webp"
+          "id": "1552309881",
+          "titulo": "iPhone 15 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1552309881",
+          "preco": 3100,
+          "localizacao": "Içara",
+          "data": "12 de nov, 11:19",
+          "imagem": "https://img.olx.com.br/thumbs700x500/31/313635221184321.webp"
         },
         {
-          "id": "1550484214",
-          "titulo": "Iphone 15 pro, 256gb nunca trocado nada!!",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-nunca-trocado-nada-1550484214",
-          "preco": 3900,
-          "localizacao": "Içara, Demboski",
-          "data": "5 de nov, 11:44",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/388602586539296.webp"
-        },
-        {
-          "id": "1557675235",
-          "titulo": "Vendo iPhone 15 Pro 256GB | Branco",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-15-pro-256gb-branco-1557675235",
-          "preco": 4700,
-          "localizacao": "Blumenau, Vila Nova",
-          "data": "1 de dez, 21:19",
-          "imagem": "https://img.olx.com.br/thumbs700x500/96/960660950860651.webp"
-        },
-        {
-          "id": "1557539930",
-          "titulo": "Iphone 15 pro 256g",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256g-1557539930",
-          "preco": 3790,
-          "localizacao": "Balneário Camboriú, Praia dos Amores",
-          "data": "1 de dez, 13:00",
-          "imagem": "https://img.olx.com.br/thumbs700x500/26/263616959426912.webp"
+          "id": "1558250350",
+          "titulo": "iPhone 15 Pro",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1558250350",
+          "preco": 3150,
+          "localizacao": "Corupá, Seminário",
+          "data": "Ontem, 16:20",
+          "imagem": "https://img.olx.com.br/thumbs700x500/87/870603836563283.webp"
         },
         {
           "id": "1558014141",
@@ -784,17 +747,62 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-todo-original-1558014141",
           "preco": 3199,
           "localizacao": "Itapema",
-          "data": "Ontem, 18:11",
+          "data": "2 de dez, 18:11",
           "imagem": "https://img.olx.com.br/thumbs700x500/84/841661350342488.webp"
         },
         {
-          "id": "1557995138",
-          "titulo": "iPhone 15 pro 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-1557995138",
-          "preco": 3800,
-          "localizacao": "Joinville, Itaum",
-          "data": "Ontem, 16:58",
-          "imagem": "https://img.olx.com.br/thumbs700x500/39/393618359556385.webp"
+          "id": "1552290653",
+          "titulo": "iPhone 15 Pro 128gb Black Titanium - Muito lindo!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-black-titanium-muito-lindo-1552290653",
+          "preco": 3199,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "12 de nov, 10:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/61/616617589520544.webp"
+        },
+        {
+          "id": "1558525232",
+          "titulo": "iPhone 15 Pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1558525232",
+          "preco": 3200,
+          "localizacao": "Florianópolis, Monte Cristo",
+          "data": "Hoje, 15:16",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/155648478882675.webp"
+        },
+        {
+          "id": "1557491221",
+          "titulo": "iPhone 15 Pro - 128 GB - Titânio Natural",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128-gb-titanio-natural-1557491221",
+          "preco": 3200,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "1 de dez, 10:06",
+          "imagem": "https://img.olx.com.br/thumbs700x500/68/688628235463151.webp"
+        },
+        {
+          "id": "1557457382",
+          "titulo": "? iPhone 15 Pro - 128 GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128-gb-1557457382",
+          "preco": 3200,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "1 de dez, 08:56",
+          "imagem": "https://img.olx.com.br/thumbs700x500/33/337629352208955.webp"
+        },
+        {
+          "id": "1554587013",
+          "titulo": "IPHONE 15 PRO / 128GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-1554587013",
+          "preco": 3200,
+          "localizacao": "Indaial, Estrada das Areias",
+          "data": "20 de nov, 08:01",
+          "imagem": "https://img.olx.com.br/thumbs700x500/72/728600348711939.webp"
+        },
+        {
+          "id": "1557573805",
+          "titulo": "IPHONE 15 PRO 128GB! 88%! PARCELO!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-88-parcelo-1557573805",
+          "preco": 3249,
+          "localizacao": "Biguaçu, Praia João Rosa",
+          "data": "1 de dez, 15:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/82/826660356992675.webp"
         },
         {
           "id": "1557303189",
@@ -806,6 +814,141 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/55/556601827691683.webp"
         },
         {
+          "id": "1551230134",
+          "titulo": "iPhone 15 Pro IMPECÁVEL",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-impecavel-1551230134",
+          "preco": 3349,
+          "localizacao": "Blumenau, Velha",
+          "data": "8 de nov, 11:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/97/979685821443676.webp"
+        },
+        {
+          "id": "1554638672",
+          "titulo": "iPhone 15 Pro 128GB Blue Titanium",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-blue-titanium-1554638672",
+          "preco": 3390,
+          "localizacao": "Joinville, Boa Vista",
+          "data": "20 de nov, 12:28",
+          "imagem": "https://img.olx.com.br/thumbs700x500/72/721663701419336.webp"
+        },
+        {
+          "id": "1555882757",
+          "titulo": "IPHONE 15 PRO 128GB! SEM DETALHES",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-sem-detalhes-1555882757",
+          "preco": 3399,
+          "localizacao": "Biguaçu, Praia João Rosa",
+          "data": "25 de nov, 11:42",
+          "imagem": "https://img.olx.com.br/thumbs700x500/21/212658828662575.webp"
+        },
+        {
+          "id": "1551596276",
+          "titulo": "iPhone 15 Pro 128GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-1551596276",
+          "preco": 3399,
+          "localizacao": "Palhoça, Aririú",
+          "data": "9 de nov, 21:36",
+          "imagem": "https://img.olx.com.br/thumbs700x500/91/919680467017812.webp"
+        },
+        {
+          "id": "1552498874",
+          "titulo": "Iphone 15 pro 128gb titano preto",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-titano-preto-1552498874",
+          "preco": 3490,
+          "localizacao": "São José, Serraria",
+          "data": "12 de nov, 20:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/28/280670108936822.webp"
+        },
+        {
+          "id": "1552025236",
+          "titulo": "iPhone 15 pro 128gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-1552025236",
+          "preco": 3499,
+          "localizacao": "Palhoça, Passa Vinte",
+          "data": "11 de nov, 11:43",
+          "imagem": "https://img.olx.com.br/thumbs700x500/94/947647465088234.webp"
+        },
+        {
+          "id": "1550842517",
+          "titulo": "iPhone 15 Pro 128gb branco - perfeito estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-branco-perfeito-estado-1550842517",
+          "preco": 3499,
+          "localizacao": "São José, Kobrasol",
+          "data": "6 de nov, 13:49",
+          "imagem": "https://img.olx.com.br/thumbs700x500/80/803676580177140.webp"
+        },
+        {
+          "id": "1556422915",
+          "titulo": "IPHONE 15 PRO",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1556422915",
+          "preco": 3500,
+          "localizacao": "Itajaí, Cidade Nova",
+          "data": "27 de nov, 06:09",
+          "imagem": "https://img.olx.com.br/thumbs700x500/34/341602828576648.webp"
+        },
+        {
+          "id": "1554248366",
+          "titulo": "iPhone 15 pro",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1554248366",
+          "preco": 3500,
+          "localizacao": "Campo Alegre",
+          "data": "18 de nov, 21:30",
+          "imagem": "https://img.olx.com.br/thumbs700x500/42/426646700550054.webp"
+        },
+        {
+          "id": "1552174587",
+          "titulo": "Iphone 15 Pro 128gb 87%",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-87-1552174587",
+          "preco": 3500,
+          "localizacao": "Laguna",
+          "data": "11 de nov, 21:26",
+          "imagem": "https://img.olx.com.br/thumbs700x500/66/661678701301415.webp"
+        },
+        {
+          "id": "1556024751",
+          "titulo": "iPhone 15 pro 128 gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128-gb-1556024751",
+          "preco": 3590,
+          "localizacao": "Florianópolis, Ingleses do Rio Vermelho",
+          "data": "25 de nov, 21:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/71/715639827107051.webp"
+        },
+        {
+          "id": "1552950856",
+          "titulo": "iPhone 15 Pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1552950856",
+          "preco": 3600,
+          "localizacao": "Florianópolis, Centro",
+          "data": "14 de nov, 19:53",
+          "imagem": "https://img.olx.com.br/thumbs700x500/29/293632462635331.webp"
+        },
+        {
+          "id": "1546970785",
+          "titulo": "iPhone 15 Pro 256gb preto - semi novo, perfeito estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-preto-semi-novo-perfeito-estado-1546970785",
+          "preco": 3699,
+          "localizacao": "São José, Kobrasol",
+          "data": "19 de nov, 16:57",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/153692573473849.webp"
+        },
+        {
+          "id": "1555083313",
+          "titulo": "iPhone 15 pro 3,700$ Aceito outro iPhone em troca com volta.",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-3-700-aceito-outro-iphone-em-troca-com-volta-1555083313",
+          "preco": 3700,
+          "localizacao": "Biguaçu, Bom Viver",
+          "data": "22 de nov, 14:43",
+          "imagem": "https://img.olx.com.br/thumbs700x500/89/896656225587238.webp"
+        },
+        {
+          "id": "1405661781",
+          "titulo": "iPhone 15 PRO - 6 Meses de Garantia - Loja física",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-6-meses-de-garantia-loja-fisica-1405661781",
+          "preco": 3740,
+          "localizacao": "Florianópolis, Centro",
+          "data": "23 de nov, 11:38",
+          "imagem": "https://img.olx.com.br/thumbs700x500/93/930688367689841.webp"
+        },
+        {
           "id": "1557221352",
           "titulo": "iPhone 15 Pro 128GB Bateria 85% Esin",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-bateria-85-esin-1557221352",
@@ -815,37 +958,82 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/38/383693701537066.webp"
         },
         {
-          "id": "1557933516",
-          "titulo": "?IPHONE 15 pro 128gb branco ?",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-branco-1557933516",
-          "preco": 3499,
-          "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 13:56",
-          "imagem": "https://img.olx.com.br/thumbs700x500/87/872664713499615.webp"
-        }
-      ],
-      "anunciosDescartadosPorPreco": [
+          "id": "1556151068",
+          "titulo": "iPhone 15 pro 128GB 86%",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-86-1556151068",
+          "preco": 3890,
+          "localizacao": "Brusque, Steffen",
+          "data": "26 de nov, 10:44",
+          "imagem": "https://img.olx.com.br/thumbs700x500/55/556603582999270.webp"
+        },
         {
-          "id": "1502769501",
-          "titulo": "iPhone 15 pro 512gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-512gb-1502769501",
-          "preco": 5200,
-          "localizacao": "Florianópolis, Centro",
-          "data": "Ontem, 14:38",
-          "imagem": "https://img.olx.com.br/thumbs700x500/18/185631043176922.webp"
+          "id": "1449326885",
+          "titulo": "iPhone 15 Pro 128gb preto semi novo em excelente estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-preto-semi-novo-em-excelente-estado-1449326885",
+          "preco": 4099,
+          "localizacao": "São José, Kobrasol",
+          "data": "20 de nov, 13:18",
+          "imagem": "https://img.olx.com.br/thumbs700x500/57/570518939249931.webp"
+        },
+        {
+          "id": "1524112311",
+          "titulo": "SEMINOVO iPhone 15 Pro Titânio Azul 128GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/seminovo-iphone-15-pro-titanio-azul-128gb-1524112311",
+          "preco": 4140,
+          "localizacao": "Criciúma, Centro",
+          "data": "9 de nov, 10:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/98/985660559383145.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosDescartadosPorPreco": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1549485503",
+          "titulo": "iPhone 15 PRO - OPORTUNIDADE",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-oportunidade-1549485503",
+          "preco": 3299,
+          "localizacao": "São José, Serraria",
+          "data": "4 de nov, 10:53",
+          "imagem": "https://img.olx.com.br/thumbs700x500/10/102629228347453.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 15 Pro 256GB",
       "url": "https://www.olx.com.br/celulares/256gb/estado-sc/norte-de-santa-catarina?q=iphone%2015%20pro&sp=1",
-      "totalAnuncios": 17,
+      "totalAnuncios": 18,
       "precoMinimo": 2800,
-      "precoMediano": 3490,
-      "precoMaximo": 4700,
+      "precoMediano": 3594.5,
+      "precoMaximo": 3700,
       "anuncios": [
+        {
+          "id": "1551457726",
+          "titulo": "IPhone 15 Pro 256g",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256g-1551457726",
+          "preco": 2800,
+          "localizacao": "São José, Jardim Cidade de Florianópolis",
+          "data": "9 de nov, 12:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/79/799618461976300.webp"
+        },
+        {
+          "id": "1555906520",
+          "titulo": "iPhone 15 Pro 256GB - pra levar hoje",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-pra-levar-hoje-1555906520",
+          "preco": 2900,
+          "localizacao": "Jaraguá do Sul, Centro",
+          "data": "25 de nov, 13:17",
+          "imagem": "https://img.olx.com.br/thumbs700x500/76/760653227553767.webp"
+        },
+        {
+          "id": "1551860962",
+          "titulo": "iPhone 15 Pro 256G",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256g-1551860962",
+          "preco": 3000,
+          "localizacao": "Balneário Camboriú, Ariribá",
+          "data": "10 de nov, 19:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/28/283602220976035.webp"
+        },
         {
           "id": "1557579706",
           "titulo": "iPhone 15 pro 256gb",
@@ -856,67 +1044,112 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/59/597639351514963.webp"
         },
         {
-          "id": "1557496821",
-          "titulo": "iPhone 15 Pro Titânio 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-titanio-256gb-1557496821",
-          "preco": 3490,
-          "localizacao": "Florianópolis, Campeche",
-          "data": "1 de dez, 10:26",
-          "imagem": "https://img.olx.com.br/thumbs700x500/10/108633355437983.webp"
-        },
-        {
-          "id": "1558077195",
-          "titulo": "iPhone 15 Pro 128GB Azul",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-azul-1558077195",
-          "preco": 3490,
-          "localizacao": "Joinville, Aventureiro",
-          "data": "Ontem, 23:40",
-          "imagem": "https://img.olx.com.br/thumbs700x500/57/573624473049684.webp"
-        },
-        {
-          "id": "1557880080",
-          "titulo": "iPhone 15 PRO",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-1557880080",
-          "preco": 3000,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 12:03",
-          "imagem": "https://img.olx.com.br/thumbs700x500/19/194623599887905.webp"
-        },
-        {
           "id": "1557876471",
           "titulo": "iPhone 15 PRO (256 GB)",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256-gb-1557876471",
           "preco": 3300,
           "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 11:58",
+          "data": "2 de dez, 11:58",
           "imagem": "https://img.olx.com.br/thumbs700x500/19/194612597256714.webp"
         },
         {
-          "id": "1556513414",
-          "titulo": "IPHONE 15 PRO - 256 GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256-gb-1556513414",
-          "preco": 3900,
+          "id": "1556651871",
+          "titulo": "iPhone 15 pro 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-1556651871",
+          "preco": 3400,
           "localizacao": "Joinville, Centro",
-          "data": "27 de nov, 12:41",
-          "imagem": "https://img.olx.com.br/thumbs700x500/74/745619349154667.webp"
+          "data": "27 de nov, 23:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/94/946680708290021.webp"
         },
         {
-          "id": "1555719605",
-          "titulo": "iPhone 15 pro top",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-top-1555719605",
-          "preco": 3000,
-          "localizacao": "Florianópolis, Vargem Grande",
-          "data": "24 de nov, 21:14",
-          "imagem": "https://img.olx.com.br/thumbs700x500/59/591612941490062.webp"
+          "id": "1548946549",
+          "titulo": "iPhone 15 Pro 256gb branco - perfeito funcionamento!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-branco-perfeito-funcionamento-1548946549",
+          "preco": 3499,
+          "localizacao": "São José, Kobrasol",
+          "data": "26 de nov, 20:17",
+          "imagem": "https://img.olx.com.br/thumbs700x500/43/431681456934591.webp"
         },
         {
-          "id": "1551457726",
-          "titulo": "IPhone 15 Pro 256g",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256g-1551457726",
-          "preco": 2800,
-          "localizacao": "São José, Jardim Cidade de Florianópolis",
-          "data": "9 de nov, 12:12",
-          "imagem": "https://img.olx.com.br/thumbs700x500/79/799618461976300.webp"
+          "id": "1551050010",
+          "titulo": "iPhone 15 Pro 256gb natural - perfeito estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-natural-perfeito-estado-1551050010",
+          "preco": 3499,
+          "localizacao": "São José, Kobrasol",
+          "data": "7 de nov, 11:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/72/724629467614795.webp"
+        },
+        {
+          "id": "1550463335",
+          "titulo": "iPhone 15 Pro 256g impecável 89% bateria",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256g-impecavel-89-bateria-1550463335",
+          "preco": 3590,
+          "localizacao": "Joinville, Petrópolis",
+          "data": "5 de nov, 11:06",
+          "imagem": "https://img.olx.com.br/thumbs700x500/87/875655580505367.webp"
+        },
+        {
+          "id": "1547631441",
+          "titulo": "iPhone 15 Pro 256gb - semi novos com garantia da loja!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-semi-novos-com-garantia-da-loja-1547631441",
+          "preco": 3599,
+          "localizacao": "São José, Kobrasol",
+          "data": "20 de nov, 17:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/31/318672217464226.webp"
+        },
+        {
+          "id": "1558568313",
+          "titulo": "iPhone 15 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1558568313",
+          "preco": 3600,
+          "localizacao": "São José, Serraria",
+          "data": "Hoje, 18:25",
+          "imagem": "https://img.olx.com.br/thumbs700x500/98/989624834675863.webp"
+        },
+        {
+          "id": "1558566744",
+          "titulo": "Iphone 15 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1558566744",
+          "preco": 3600,
+          "localizacao": "São José, Serraria",
+          "data": "Hoje, 18:17",
+          "imagem": "https://img.olx.com.br/thumbs700x500/72/729684957934420.webp"
+        },
+        {
+          "id": "1554625693",
+          "titulo": "iPhone 15 Pro 256GB Titânio Natural - Bateria 87%",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-titanio-natural-bateria-87-1554625693",
+          "preco": 3600,
+          "localizacao": "Florianópolis, Ingleses do Rio Vermelho",
+          "data": "20 de nov, 11:31",
+          "imagem": "https://img.olx.com.br/thumbs700x500/67/674633581983905.webp"
+        },
+        {
+          "id": "1551152869",
+          "titulo": "iPhone 15 pro 256g",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256g-1551152869",
+          "preco": 3600,
+          "localizacao": "Brusque, Centro I",
+          "data": "7 de nov, 20:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/65/656646223007134.webp"
+        },
+        {
+          "id": "1554664238",
+          "titulo": "iPhone 15 pro 256gb Usado - Oportunidade!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-usado-oportunidade-1554664238",
+          "preco": 3650,
+          "localizacao": "Florianópolis, São João do Rio Vermelho",
+          "data": "20 de nov, 14:27",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/732658588030566.webp"
+        },
+        {
+          "id": "1552707696",
+          "titulo": "iPhone 15 Pro 256gb natural seminovo impecável",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-natural-seminovo-impecavel-1552707696",
+          "preco": 3699,
+          "localizacao": "São José, Kobrasol",
+          "data": "13 de nov, 16:56",
+          "imagem": "https://img.olx.com.br/thumbs700x500/15/155609704584627.webp"
         },
         {
           "id": "1550592666",
@@ -928,90 +1161,37 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/80/808642945264167.webp"
         },
         {
-          "id": "1550484214",
-          "titulo": "Iphone 15 pro, 256gb nunca trocado nada!!",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-nunca-trocado-nada-1550484214",
-          "preco": 3900,
-          "localizacao": "Içara, Demboski",
-          "data": "5 de nov, 11:44",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/388602586539296.webp"
-        },
-        {
-          "id": "1557675235",
-          "titulo": "Vendo iPhone 15 Pro 256GB | Branco",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-15-pro-256gb-branco-1557675235",
-          "preco": 4700,
-          "localizacao": "Blumenau, Vila Nova",
-          "data": "1 de dez, 21:19",
-          "imagem": "https://img.olx.com.br/thumbs700x500/96/960660950860651.webp"
-        },
-        {
-          "id": "1557539930",
-          "titulo": "Iphone 15 pro 256g",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256g-1557539930",
-          "preco": 3790,
-          "localizacao": "Balneário Camboriú, Praia dos Amores",
-          "data": "1 de dez, 13:00",
-          "imagem": "https://img.olx.com.br/thumbs700x500/26/263616959426912.webp"
-        },
-        {
-          "id": "1558014141",
-          "titulo": "iPhone 15 Pro Todo original",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-todo-original-1558014141",
-          "preco": 3199,
-          "localizacao": "Itapema",
-          "data": "Ontem, 18:11",
-          "imagem": "https://img.olx.com.br/thumbs700x500/84/841661350342488.webp"
-        },
-        {
-          "id": "1557995138",
+          "id": "1554008416",
           "titulo": "iPhone 15 pro 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-1557995138",
-          "preco": 3800,
-          "localizacao": "Joinville, Itaum",
-          "data": "Ontem, 16:58",
-          "imagem": "https://img.olx.com.br/thumbs700x500/39/393618359556385.webp"
-        },
-        {
-          "id": "1557303189",
-          "titulo": "iPhone 15 pro branco 128gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-branco-128gb-1557303189",
-          "preco": 3250,
-          "localizacao": "Joinville, América",
-          "data": "30 de nov, 17:02",
-          "imagem": "https://img.olx.com.br/thumbs700x500/55/556601827691683.webp"
-        },
-        {
-          "id": "1557221352",
-          "titulo": "iPhone 15 Pro 128GB Bateria 85% Esin",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-128gb-bateria-85-esin-1557221352",
-          "preco": 3790,
-          "localizacao": "Joinville, João Costa",
-          "data": "30 de nov, 12:06",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/383693701537066.webp"
-        },
-        {
-          "id": "1557933516",
-          "titulo": "?IPHONE 15 pro 128gb branco ?",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-128gb-branco-1557933516",
-          "preco": 3499,
-          "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 13:56",
-          "imagem": "https://img.olx.com.br/thumbs700x500/87/872664713499615.webp"
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-256gb-1554008416",
+          "preco": 3700,
+          "localizacao": "São José, Flor de Nápolis",
+          "data": "18 de nov, 07:34",
+          "imagem": "https://img.olx.com.br/thumbs700x500/61/616631580794274.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
         {
-          "id": "1502769501",
-          "titulo": "iPhone 15 pro 512gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-512gb-1502769501",
-          "preco": 5200,
-          "localizacao": "Florianópolis, Centro",
-          "data": "Ontem, 14:38",
-          "imagem": "https://img.olx.com.br/thumbs700x500/18/185631043176922.webp"
+          "id": "1558220462",
+          "titulo": "iPhone 15 pro 256gb de memória 87% de bateria tudo original",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-256gb-de-memoria-87-de-bateria-tudo-original-1558220462",
+          "preco": 1899,
+          "localizacao": "Joinville, Centro",
+          "data": "Ontem, 14:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/582659470160011.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1550191747",
+          "titulo": "iPhone 15 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-1550191747",
+          "preco": 3600,
+          "localizacao": "Florianópolis, Saco dos Limões",
+          "data": "4 de nov, 11:16",
+          "imagem": "https://img.olx.com.br/thumbs700x500/47/475646221238122.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
@@ -1019,8 +1199,8 @@
       "url": "https://www.olx.com.br/celulares/apple/iphone-15-pro-max/estado-sc/norte-de-santa-catarina?sp=1",
       "totalAnuncios": 44,
       "precoMinimo": 3100,
-      "precoMediano": 3725,
-      "precoMaximo": 3950,
+      "precoMediano": 3700,
+      "precoMaximo": 3900,
       "anuncios": [
         {
           "id": "1553424484",
@@ -1039,6 +1219,15 @@
           "localizacao": "Florianópolis, Ingleses",
           "data": "11 de nov, 10:26",
           "imagem": "https://img.olx.com.br/thumbs700x500/18/187604828043206.webp"
+        },
+        {
+          "id": "1558538854",
+          "titulo": "iPhone 15 pro max 256gb PRA HOJE",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-pra-hoje-1558538854",
+          "preco": 3150,
+          "localizacao": "São José, Serraria",
+          "data": "Hoje, 16:11",
+          "imagem": "https://img.olx.com.br/thumbs700x500/98/980688479152832.webp"
         },
         {
           "id": "1557439765",
@@ -1101,7 +1290,16 @@
           "preco": 3490,
           "localizacao": "Balneário Camboriú, Centro",
           "data": "30 de nov, 22:22",
-          "imagem": "https://img.olx.com.br/thumbs700x500/84/848612825140697.webp"
+          "imagem": "https://img.olx.com.br/thumbs700x500/35/358638478798636.webp"
+        },
+        {
+          "id": "1558154593",
+          "titulo": "iPhone 15 Pro Max -256gb- titânio azul",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-256gb-titanio-azul-1558154593",
+          "preco": 3500,
+          "localizacao": "Balneário Camboriú, Vila Real",
+          "data": "Ontem, 10:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/91/917685839564317.webp"
         },
         {
           "id": "1557530621",
@@ -1140,24 +1338,6 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/43/430626581191733.webp"
         },
         {
-          "id": "1489359622",
-          "titulo": "iPhone 15 Pro Max 256GB Chip Bloqueado Só Pega Wifi",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-chip-bloqueado-so-pega-wifi-1489359622",
-          "preco": 3599,
-          "localizacao": "Criciúma, Centro",
-          "data": "4 de nov, 07:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/73/730692143362421.webp"
-        },
-        {
-          "id": "1555606416",
-          "titulo": "iPhone 15 Pro Max 256",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-256-1555606416",
-          "preco": 3600,
-          "localizacao": "Navegantes, Gravatá",
-          "data": "24 de nov, 13:51",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/387655343389649.webp"
-        },
-        {
           "id": "1555179900",
           "titulo": "Iphone 15 pro max 256gb",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-1555179900",
@@ -1181,8 +1361,17 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-oportunidade-1557794459",
           "preco": 3699,
           "localizacao": "Florianópolis, Tapera da Base",
-          "data": "Ontem, 07:57",
+          "data": "2 de dez, 07:57",
           "imagem": "https://img.olx.com.br/thumbs700x500/89/897634591249583.webp"
+        },
+        {
+          "id": "1558450831",
+          "titulo": "IPHONE 15 PRO MAX 256G",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256g-1558450831",
+          "preco": 3700,
+          "localizacao": "Florianópolis, Abraão",
+          "data": "Hoje, 11:31",
+          "imagem": "https://img.olx.com.br/thumbs700x500/49/499629350116376.webp"
         },
         {
           "id": "1557979767",
@@ -1190,7 +1379,7 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-256gb-1557979767",
           "preco": 3700,
           "localizacao": "Joinville, Guanabara",
-          "data": "Ontem, 15:56",
+          "data": "2 de dez, 15:56",
           "imagem": "https://img.olx.com.br/thumbs700x500/80/808648236720049.webp"
         },
         {
@@ -1253,7 +1442,7 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-256gb-1558126584",
           "preco": 3799,
           "localizacao": "Camboriú, Areias",
-          "data": "Hoje, 08:34",
+          "data": "Ontem, 08:34",
           "imagem": "https://img.olx.com.br/thumbs700x500/98/984697475942122.webp"
         },
         {
@@ -1266,12 +1455,30 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/37/378602811552567.webp"
         },
         {
+          "id": "1558423221",
+          "titulo": "Iphone 15 pro max 256",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-256-1558423221",
+          "preco": 3800,
+          "localizacao": "Joinville, Boa Vista",
+          "data": "Hoje, 09:47",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/140603352841207.webp"
+        },
+        {
+          "id": "1558373050",
+          "titulo": "? iPhone 15 Pro Max - 512 GB valor final",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-512-gb-valor-final-1558373050",
+          "preco": 3800,
+          "localizacao": "Florianópolis, Rio Vermelho",
+          "data": "Hoje, 01:04",
+          "imagem": "https://img.olx.com.br/thumbs700x500/61/613647599619358.webp"
+        },
+        {
           "id": "1558065755",
           "titulo": "IPHONE 15 PRO MAX 256GB",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-1558065755",
           "preco": 3800,
           "localizacao": "São José, Forquilhas",
-          "data": "Ontem, 22:27",
+          "data": "2 de dez, 22:27",
           "imagem": "https://img.olx.com.br/thumbs700x500/33/335689591365648.webp"
         },
         {
@@ -1291,15 +1498,6 @@
           "localizacao": "São José, Serraria",
           "data": "25 de nov, 21:15",
           "imagem": "https://img.olx.com.br/thumbs700x500/54/541619460963481.webp"
-        },
-        {
-          "id": "1555338658",
-          "titulo": "iPhone 15 pro Max",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-1555338658",
-          "preco": 3800,
-          "localizacao": "Jaraguá do Sul, João Pessoa",
-          "data": "23 de nov, 15:13",
-          "imagem": "https://img.olx.com.br/thumbs700x500/66/667603101515616.webp"
         },
         {
           "id": "1539326351",
@@ -1327,6 +1525,15 @@
           "localizacao": "Joinville, Aventureiro",
           "data": "6 de nov, 16:11",
           "imagem": "https://img.olx.com.br/thumbs700x500/10/100693228641683.webp"
+        },
+        {
+          "id": "1558385218",
+          "titulo": "iPhone 15 pro Max",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-1558385218",
+          "preco": 3850,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "Hoje, 03:22",
+          "imagem": "https://img.olx.com.br/thumbs700x500/55/556605957884541.webp"
         },
         {
           "id": "1557456370",
@@ -1390,33 +1597,6 @@
           "localizacao": "Palhoça, Bela Vista",
           "data": "7 de nov, 18:46",
           "imagem": "https://img.olx.com.br/thumbs700x500/50/502623708744722.webp"
-        },
-        {
-          "id": "1554788873",
-          "titulo": "iPhone 15 Pro Max 256gb - Garantia de 6 Meses- Parcelo em até 18x",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-garantia-de-6-meses-parcelo-em-ate-18x-1554788873",
-          "preco": 3950,
-          "localizacao": "São José, Bela Vista",
-          "data": "21 de nov, 03:48",
-          "imagem": "https://img.olx.com.br/thumbs700x500/12/123664948207581.webp"
-        },
-        {
-          "id": "1553072868",
-          "titulo": "IPHONE 15 PRO MAX 512 GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-15-pro-max-512-gb-1553072868",
-          "preco": 3950,
-          "localizacao": "Balneário Piçarras",
-          "data": "15 de nov, 09:25",
-          "imagem": "https://img.olx.com.br/thumbs700x500/75/758645228671106.webp"
-        },
-        {
-          "id": "1549881132",
-          "titulo": "iPhone 15 Pro Max 256gb - Loja Física - Garantia de 6 Meses",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-loja-fisica-garantia-de-6-meses-1549881132",
-          "preco": 3950,
-          "localizacao": "São José, Bela Vista",
-          "data": "5 de nov, 09:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/39/395661589227318.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
@@ -1439,51 +1619,34 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/69/693645469176346.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1489359622",
+          "titulo": "iPhone 15 Pro Max 256GB Chip Bloqueado Só Pega Wifi",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-15-pro-max-256gb-chip-bloqueado-so-pega-wifi-1489359622",
+          "preco": 3599,
+          "localizacao": "Criciúma, Centro",
+          "data": "4 de nov, 07:39",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/730692143362421.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 16 128GB",
       "url": "https://www.olx.com.br/celulares/apple/iphone-16/128gb/estado-sc/norte-de-santa-catarina?sp=1",
-      "totalAnuncios": 26,
-      "precoMinimo": 2800,
-      "precoMediano": 3499,
-      "precoMaximo": 3599,
+      "totalAnuncios": 28,
+      "precoMinimo": 3199,
+      "precoMediano": 3499.5,
+      "precoMaximo": 3680,
       "anuncios": [
-        {
-          "id": "1550774291",
-          "titulo": "IPHONE 16 - 128gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-128gb-1550774291",
-          "preco": 2800,
-          "localizacao": "Florianópolis, Capoeiras",
-          "data": "6 de nov, 09:24",
-          "imagem": "https://img.olx.com.br/thumbs700x500/77/774631102896977.webp"
-        },
-        {
-          "id": "1557088042",
-          "titulo": "iPhone 16",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1557088042",
-          "preco": 2900,
-          "localizacao": "Florianópolis, Cachoeira do Bom Jesus",
-          "data": "29 de nov, 19:59",
-          "imagem": "https://img.olx.com.br/thumbs700x500/79/798630342940312.webp"
-        },
-        {
-          "id": "1557239150",
-          "titulo": "iPhone 16",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1557239150",
-          "preco": 2999,
-          "localizacao": "Florianópolis, Centro",
-          "data": "30 de nov, 13:18",
-          "imagem": "https://img.olx.com.br/thumbs700x500/91/910688823000513.webp"
-        },
         {
           "id": "1523854789",
           "titulo": "IPHONE 16 NOVO",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-novo-1523854789",
           "preco": 3199,
           "localizacao": "Florianópolis, Centro",
-          "data": "Ontem, 11:10",
+          "data": "Hoje, 11:11",
           "imagem": "https://img.olx.com.br/thumbs700x500/79/799609799338190.webp"
         },
         {
@@ -1523,6 +1686,24 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/43/431692341322792.webp"
         },
         {
+          "id": "1558459484",
+          "titulo": "iPhone 16 128gb Preto (seminovo)",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-128gb-preto-seminovo-1558459484",
+          "preco": 3400,
+          "localizacao": "Jaraguá do Sul, Barra do Rio Molha",
+          "data": "Hoje, 12:06",
+          "imagem": "https://img.olx.com.br/thumbs700x500/36/367636955115643.webp"
+        },
+        {
+          "id": "1558415215",
+          "titulo": "iPhone 16 128GB 93% Bateria",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-128gb-93-bateria-1558415215",
+          "preco": 3400,
+          "localizacao": "Gaspar, Belchior Baixo",
+          "data": "Hoje, 09:04",
+          "imagem": "https://img.olx.com.br/thumbs700x500/29/297601591369700.webp"
+        },
+        {
           "id": "1556826385",
           "titulo": "iPhone 16 128Gb",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-128gb-1556826385",
@@ -1546,26 +1727,8 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1558125996",
           "preco": 3450,
           "localizacao": "Florianópolis, Balneário",
-          "data": "Hoje, 08:30",
+          "data": "Ontem, 08:30",
           "imagem": "https://img.olx.com.br/thumbs700x500/13/137618471811123.webp"
-        },
-        {
-          "id": "1557850994",
-          "titulo": "Iphone 16- MUITO NOVO!",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-muito-novo-1557850994",
-          "preco": 3450,
-          "localizacao": "Joinville, Glória",
-          "data": "Ontem, 10:36",
-          "imagem": "https://img.olx.com.br/thumbs700x500/19/199681110706672.webp"
-        },
-        {
-          "id": "1557361719",
-          "titulo": "iPhone 16 seminovo",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-seminovo-1557361719",
-          "preco": 3499,
-          "localizacao": "Itajaí, Cordeiros",
-          "data": "30 de nov, 21:06",
-          "imagem": "https://img.olx.com.br/thumbs700x500/66/663618582886522.webp"
         },
         {
           "id": "1544226269",
@@ -1676,6 +1839,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/91/912690821158413.webp"
         },
         {
+          "id": "1558172024",
+          "titulo": "IPHONE 16 128GB! GARANTIA APPLE! 93%! PARCELO!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-128gb-garantia-apple-93-parcelo-1558172024",
+          "preco": 3599,
+          "localizacao": "Biguaçu, Praia João Rosa",
+          "data": "Ontem, 11:35",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/143607116569695.webp"
+        },
+        {
           "id": "1551311271",
           "titulo": "IPHONE 16 128GB! PARCELO! 89%",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-128gb-parcelo-89-1551311271",
@@ -1683,6 +1855,42 @@
           "localizacao": "Biguaçu, Praia João Rosa",
           "data": "8 de nov, 18:09",
           "imagem": "https://img.olx.com.br/thumbs700x500/43/431605227375556.webp"
+        },
+        {
+          "id": "1556759988",
+          "titulo": "iPhone 16",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1556759988",
+          "preco": 3600,
+          "localizacao": "Palhoça, Guarda do Cubatão",
+          "data": "28 de nov, 08:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/140683704152672.webp"
+        },
+        {
+          "id": "1552057147",
+          "titulo": "Lindo iPhone 16 128GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/lindo-iphone-16-128gb-1552057147",
+          "preco": 3600,
+          "localizacao": "Palhoça, Bela Vista",
+          "data": "11 de nov, 13:37",
+          "imagem": "https://img.olx.com.br/thumbs700x500/74/745614341471420.webp"
+        },
+        {
+          "id": "1551539060",
+          "titulo": "IPHONE 16 128gb 91%",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-128gb-91-1551539060",
+          "preco": 3650,
+          "localizacao": "São José, Fazenda Santo Antônio",
+          "data": "9 de nov, 17:18",
+          "imagem": "https://img.olx.com.br/thumbs700x500/89/895624467422533.webp"
+        },
+        {
+          "id": "1557301261",
+          "titulo": "IPHONE 16 AZUL 128GB BATERIA 81%",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-azul-128gb-bateria-81-1557301261",
+          "preco": 3680,
+          "localizacao": "Joinville, Centro",
+          "data": "30 de nov, 16:53",
+          "imagem": "https://img.olx.com.br/thumbs700x500/66/666664581874314.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
@@ -1694,29 +1902,46 @@
           "localizacao": "Palhoça, Ponte do Imaruim",
           "data": "20 de nov, 04:22",
           "imagem": "https://img.olx.com.br/thumbs700x500/71/718640229669992.webp"
-        }
-      ],
-      "anunciosMaisAntigosQue30Dias": [
+        },
         {
-          "id": "1549912422",
-          "titulo": "? IPHONE 16 - 128GB | IMPECÁVEL!",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-128gb-impecavel-1549912422",
-          "preco": 3200,
-          "localizacao": "Joinville, Vila Nova",
-          "data": "3 de nov, 13:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/64/648615702754193.webp"
+          "id": "1550774291",
+          "titulo": "IPHONE 16 - 128gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-128gb-1550774291",
+          "preco": 2800,
+          "localizacao": "Florianópolis, Capoeiras",
+          "data": "6 de nov, 09:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/77/774631102896977.webp"
+        },
+        {
+          "id": "1557088042",
+          "titulo": "iPhone 16",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1557088042",
+          "preco": 2900,
+          "localizacao": "Florianópolis, Cachoeira do Bom Jesus",
+          "data": "29 de nov, 19:59",
+          "imagem": "https://img.olx.com.br/thumbs700x500/79/798630342940312.webp"
         }
       ],
+      "anunciosMaisAntigosQue30Dias": [],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 16 256GB",
       "url": "https://www.olx.com.br/celulares/apple/iphone-16/256gb/estado-sc/norte-de-santa-catarina?sp=1",
-      "totalAnuncios": 11,
-      "precoMinimo": 3500,
-      "precoMediano": 4100,
+      "totalAnuncios": 10,
+      "precoMinimo": 3100,
+      "precoMediano": 4149.5,
       "precoMaximo": 4690,
       "anuncios": [
+        {
+          "id": "1558514540",
+          "titulo": "Iphone 16 256gb funcionando tudo leia a descrição",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-funcionando-tudo-leia-a-descricao-1558514540",
+          "preco": 3100,
+          "localizacao": "Florianópolis, Canasvieiras",
+          "data": "Hoje, 14:43",
+          "imagem": "https://img.olx.com.br/thumbs700x500/40/402664235663834.webp"
+        },
         {
           "id": "1555661615",
           "titulo": "iPhone 16 256Gb excelente",
@@ -1725,15 +1950,6 @@
           "localizacao": "Florianópolis, Córrego Grande",
           "data": "28 de nov, 17:14",
           "imagem": "https://img.olx.com.br/thumbs700x500/55/557665822206271.webp"
-        },
-        {
-          "id": "1549664896",
-          "titulo": "iPhone 16 Black 256Gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-black-256gb-1549664896",
-          "preco": 3650,
-          "localizacao": "Itapema",
-          "data": "4 de nov, 10:34",
-          "imagem": "https://img.olx.com.br/thumbs700x500/30/306681706134532.webp"
         },
         {
           "id": "1557380648",
@@ -1754,22 +1970,22 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/32/324684820161809.webp"
         },
         {
-          "id": "1558075774",
-          "titulo": "Iphone 16",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1558075774",
-          "preco": 3999,
-          "localizacao": "Biguaçu, Jardim Janaína",
-          "data": "Ontem, 23:27",
-          "imagem": "https://img.olx.com.br/thumbs700x500/55/550608355534577.webp"
+          "id": "1556172640",
+          "titulo": "iPhone 16 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-1556172640",
+          "preco": 4000,
+          "localizacao": "São José, Picadas do Sul",
+          "data": "26 de nov, 11:54",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/145615468917435.webp"
         },
         {
-          "id": "1549734997",
-          "titulo": "Iphone 16 - 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-256gb-1549734997",
-          "preco": 4100,
-          "localizacao": "Jaraguá do Sul, Centro",
-          "data": "4 de nov, 09:50",
-          "imagem": "https://img.olx.com.br/thumbs700x500/25/257610223104552.webp"
+          "id": "1558287001",
+          "titulo": "iPhone 16 256gb Black Titanium - Bateria 94%! Todo original!! Barbada",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-black-titanium-bateria-94-todo-original-barbada-1558287001",
+          "preco": 4299,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "Ontem, 18:53",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/395651479305135.webp"
         },
         {
           "id": "1556890081",
@@ -1781,22 +1997,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/11/119631109237543.webp"
         },
         {
-          "id": "1556172640",
-          "titulo": "iPhone 16 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-1556172640",
-          "preco": 4300,
-          "localizacao": "São José, Picadas do Sul",
-          "data": "26 de nov, 11:54",
-          "imagem": "https://img.olx.com.br/thumbs700x500/14/145615468917435.webp"
-        },
-        {
-          "id": "1557967500",
-          "titulo": "IPHONE 16 - 256GB - Preto",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-preto-1557967500",
+          "id": "1558259355",
+          "titulo": "IPHONE 16",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-1558259355",
           "preco": 4500,
-          "localizacao": "Palhoça, Ponte do Imaruim",
-          "data": "Ontem, 15:16",
-          "imagem": "https://img.olx.com.br/thumbs700x500/52/523668355193823.webp"
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "Ontem, 16:57",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/736692118007402.webp"
         },
         {
           "id": "1554242129",
@@ -1820,13 +2027,13 @@
       "anunciosDescartadosPorPreco": [],
       "anunciosMaisAntigosQue30Dias": [
         {
-          "id": "1549972607",
-          "titulo": "iPhone 16 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-256gb-1549972607",
-          "preco": 3800,
-          "localizacao": "Florianópolis, Centro",
-          "data": "3 de nov, 16:58",
-          "imagem": "https://img.olx.com.br/thumbs700x500/34/349672348107457.webp"
+          "id": "1549734997",
+          "titulo": "Iphone 16 - 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-256gb-1549734997",
+          "preco": 4100,
+          "localizacao": "Jaraguá do Sul, Centro",
+          "data": "4 de nov, 09:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/25/257610223104552.webp"
         }
       ],
       "anunciosDataNaoReconhecida": []
@@ -1839,6 +2046,15 @@
       "precoMediano": 4299,
       "precoMaximo": 4840,
       "anuncios": [
+        {
+          "id": "1558437776",
+          "titulo": "iPhone 16 pro 128gb pego iPhone + volta",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-128gb-pego-iphone-volta-1558437776",
+          "preco": 3800,
+          "localizacao": "Blumenau, Velha Central",
+          "data": "Hoje, 10:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/10/108657111082287.webp"
+        },
         {
           "id": "1552112650",
           "titulo": "iPhone 16 PRO",
@@ -1917,7 +2133,7 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-128gb-1514467441",
           "preco": 4189,
           "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 21:13",
+          "data": "2 de dez, 21:13",
           "imagem": "https://img.olx.com.br/thumbs700x500/94/945644772022653.webp"
         },
         {
@@ -1993,15 +2209,6 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/23/235617824630037.webp"
         },
         {
-          "id": "1552745632",
-          "titulo": "iPhone 16 pro",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-1552745632",
-          "preco": 4300,
-          "localizacao": "Itajaí, São Vicente",
-          "data": "13 de nov, 20:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/90/901638708505948.webp"
-        },
-        {
           "id": "1546895777",
           "titulo": "iPhone 16 Pro 128gb desert - perfeito estado!!",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-128gb-desert-perfeito-estado-1546895777",
@@ -2009,6 +2216,15 @@
           "localizacao": "São José, Kobrasol",
           "data": "22 de nov, 19:04",
           "imagem": "https://img.olx.com.br/thumbs700x500/84/845655214392691.webp"
+        },
+        {
+          "id": "1558263198",
+          "titulo": "IPHONE 16 PRO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-1558263198",
+          "preco": 4499,
+          "localizacao": "Biguaçu, Jardim Janaína",
+          "data": "Ontem, 17:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/24/242636353387406.webp"
         },
         {
           "id": "1550504019",
@@ -2065,15 +2281,6 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/76/763649705878061.webp"
         },
         {
-          "id": "1550286252",
-          "titulo": "iPhone 16 Pro 128 Gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-128-gb-1550286252",
-          "preco": 4550,
-          "localizacao": "Florianópolis, José Mendes",
-          "data": "4 de nov, 16:12",
-          "imagem": "https://img.olx.com.br/thumbs700x500/57/575605704278522.webp"
-        },
-        {
           "id": "1553651175",
           "titulo": "iPhone 16 Pro 128gb - 92% de Saúde da Bateria - Em Perfeito Estado",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-128gb-92-de-saude-da-bateria-em-perfeito-estado-1553651175",
@@ -2122,22 +2329,13 @@
       "anunciosDescartadosPorPreco": [],
       "anunciosMaisAntigosQue30Dias": [
         {
-          "id": "1514177237",
-          "titulo": "iPhone 16 pro",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-1514177237",
-          "preco": 4000,
-          "localizacao": "Florianópolis, Jurerê",
-          "data": "3 de nov, 19:59",
-          "imagem": "https://img.olx.com.br/thumbs700x500/55/552613535015998.webp"
-        },
-        {
-          "id": "1549825149",
-          "titulo": "iPhone 16 PRO",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-1549825149",
-          "preco": 4900,
-          "localizacao": "Blumenau, Velha Grande",
-          "data": "3 de nov, 09:06",
-          "imagem": "https://img.olx.com.br/thumbs700x500/82/820640342287628.webp"
+          "id": "1550286252",
+          "titulo": "iPhone 16 Pro 128 Gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-128-gb-1550286252",
+          "preco": 4550,
+          "localizacao": "Florianópolis, José Mendes",
+          "data": "4 de nov, 16:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/57/575605704278522.webp"
         }
       ],
       "anunciosDataNaoReconhecida": []
@@ -2147,7 +2345,7 @@
       "url": "https://www.olx.com.br/celulares/apple/iphone-16-pro/256gb/estado-sc/norte-de-santa-catarina?sp=1",
       "totalAnuncios": 20,
       "precoMinimo": 3900,
-      "precoMediano": 4549.5,
+      "precoMediano": 4699,
       "precoMaximo": 5100,
       "anuncios": [
         {
@@ -2160,40 +2358,22 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/30/301683709428396.webp"
         },
         {
-          "id": "1554173206",
-          "titulo": "iPhone 16 Pro 256GB",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-1554173206",
-          "preco": 4099,
-          "localizacao": "Palhoça, Pagani",
-          "data": "18 de nov, 16:17",
-          "imagem": "https://img.olx.com.br/thumbs700x500/44/448615704020687.webp"
-        },
-        {
           "id": "1554919706",
           "titulo": "iPhone 16 Pro 256 GB",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256-gb-1554919706",
-          "preco": 4199,
+          "preco": 4179,
           "localizacao": "Florianópolis, Campeche",
           "data": "21 de nov, 17:53",
           "imagem": "https://img.olx.com.br/thumbs700x500/40/406659467393818.webp"
         },
         {
-          "id": "1554259388",
-          "titulo": "vendo iPhone 16 PRO 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-16-pro-256gb-1554259388",
-          "preco": 4200,
-          "localizacao": "Blumenau, Victor Konder",
-          "data": "18 de nov, 22:37",
-          "imagem": "https://img.olx.com.br/thumbs700x500/36/360695821973374.webp"
-        },
-        {
-          "id": "1554052832",
-          "titulo": "iPhone 16 pro - 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-1554052832",
-          "preco": 4290,
-          "localizacao": "Florianópolis, Balneário",
-          "data": "18 de nov, 11:07",
-          "imagem": "https://img.olx.com.br/thumbs700x500/42/426668945908590.webp"
+          "id": "1558337814",
+          "titulo": "iPhone 16 Pro 256GB - Titânio Deserto | IMPECÁVEL, ESTADO DE NOVO!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-titanio-deserto-impecavel-estado-de-novo-1558337814",
+          "preco": 4299,
+          "localizacao": "Florianópolis, João Paulo",
+          "data": "Ontem, 22:54",
+          "imagem": "https://img.olx.com.br/thumbs700x500/56/561698116903323.webp"
         },
         {
           "id": "1557229023",
@@ -2219,7 +2399,7 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-16-pro-256gb-1558048026",
           "preco": 4500,
           "localizacao": "Palhoça, Nova Palhoça",
-          "data": "Ontem, 20:56",
+          "data": "2 de dez, 20:56",
           "imagem": "https://img.olx.com.br/thumbs700x500/74/749674232770046.webp"
         },
         {
@@ -2228,7 +2408,7 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-novo-todo-original-nunca-aberto-e-sujeito-a-qualquer-teste-1557904007",
           "preco": 4500,
           "localizacao": "Palhoça, Bela Vista",
-          "data": "Ontem, 12:44",
+          "data": "2 de dez, 12:44",
           "imagem": "https://img.olx.com.br/thumbs700x500/67/672657353000316.webp"
         },
         {
@@ -2250,6 +2430,15 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/47/475623464366661.webp"
         },
         {
+          "id": "1530610205",
+          "titulo": "iPhone 16 Pro 256gb desert seminovo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-desert-seminovo-1530610205",
+          "preco": 4699,
+          "localizacao": "São José, Kobrasol",
+          "data": "Hoje, 16:36",
+          "imagem": "https://img.olx.com.br/thumbs700x500/69/690603077705466.webp"
+        },
+        {
           "id": "1520552603",
           "titulo": "iPhone 16 Pro 256gb Desert semi novo perfeito!!",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-desert-semi-novo-perfeito-1520552603",
@@ -2266,15 +2455,6 @@
           "localizacao": "São José, Kobrasol",
           "data": "18 de nov, 19:24",
           "imagem": "https://img.olx.com.br/thumbs700x500/72/721614442975660.webp"
-        },
-        {
-          "id": "1530610205",
-          "titulo": "iPhone 16 Pro 256gb desert seminovo",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-desert-seminovo-1530610205",
-          "preco": 4699,
-          "localizacao": "São José, Kobrasol",
-          "data": "9 de nov, 18:29",
-          "imagem": "https://img.olx.com.br/thumbs700x500/69/690603077705466.webp"
         },
         {
           "id": "1557394680",
@@ -2313,6 +2493,24 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/86/861697704753500.webp"
         },
         {
+          "id": "1558537332",
+          "titulo": "iPhone 16 pro 256gb branco bateria 87% - 5000 pix",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-256gb-branco-bateria-87-5000-pix-1558537332",
+          "preco": 5000,
+          "localizacao": "Joinville, Anita Garibaldi",
+          "data": "Hoje, 16:04",
+          "imagem": "https://img.olx.com.br/thumbs700x500/37/371654475883493.webp"
+        },
+        {
+          "id": "1558536969",
+          "titulo": "iPhone 16 pro 256gb bateria 90% preto. Valor 5 mil pix",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-256gb-bateria-90-preto-valor-5-mil-pix-1558536969",
+          "preco": 5000,
+          "localizacao": "Joinville, Anita Garibaldi",
+          "data": "Hoje, 16:02",
+          "imagem": "https://img.olx.com.br/thumbs700x500/57/575622718998065.webp"
+        },
+        {
           "id": "1555065853",
           "titulo": "iPhone 16 Pro Black 256GB",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-black-256gb-1555065853",
@@ -2342,27 +2540,35 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/47/477680821167097.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [
-        {
-          "id": "1512741373",
-          "titulo": "iphone 16 pro 256gb lacrado",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-256gb-lacrado-1512741373",
-          "preco": 6250,
-          "localizacao": "Florianópolis, Jurerê",
-          "data": "3 de nov, 20:01",
-          "imagem": "https://img.olx.com.br/thumbs700x500/85/852604770521876.webp"
-        }
-      ],
+      "anunciosMaisAntigosQue30Dias": [],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 16 Pro Max",
       "url": "https://www.olx.com.br/celulares/apple/iphone-16-pro-max/estado-sc/norte-de-santa-catarina?sp=1",
-      "totalAnuncios": 39,
-      "precoMinimo": 4000,
-      "precoMediano": 4899,
+      "totalAnuncios": 38,
+      "precoMinimo": 3990,
+      "precoMediano": 4849,
       "precoMaximo": 4999,
       "anuncios": [
+        {
+          "id": "1557541178",
+          "titulo": "iPhone 16 PRO MAX 256GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-1557541178",
+          "preco": 3990,
+          "localizacao": "Joinville, Santo Antônio",
+          "data": "1 de dez, 13:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/38/389675236571926.webp"
+        },
+        {
+          "id": "1558168744",
+          "titulo": "iPhone 16 pro Max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-1558168744",
+          "preco": 4000,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "Ontem, 11:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/22/227681712299671.webp"
+        },
         {
           "id": "1554178019",
           "titulo": "iPhone 16 pro Max 256gb",
@@ -2373,22 +2579,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/32/327697580650189.webp"
         },
         {
-          "id": "1557541178",
-          "titulo": "iPhone 16 PRO MAX 256GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-1557541178",
-          "preco": 4200,
-          "localizacao": "Joinville, Santo Antônio",
-          "data": "1 de dez, 13:05",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/389675236571926.webp"
-        },
-        {
-          "id": "1557380043",
-          "titulo": "Iphone 16 pro max",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-1557380043",
-          "preco": 4200,
-          "localizacao": "Itapema",
-          "data": "30 de nov, 22:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/38/389622460374633.webp"
+          "id": "1558521432",
+          "titulo": "16 pro max",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/16-pro-max-1558521432",
+          "preco": 4199,
+          "localizacao": "Blumenau, Itoupava Seca",
+          "data": "Hoje, 15:11",
+          "imagem": "https://img.olx.com.br/thumbs700x500/93/935651352266880.webp"
         },
         {
           "id": "1554279131",
@@ -2398,15 +2595,6 @@
           "localizacao": "São José, Campinas",
           "data": "19 de nov, 01:00",
           "imagem": "https://img.olx.com.br/thumbs700x500/87/870665827258842.webp"
-        },
-        {
-          "id": "1549998289",
-          "titulo": "iPhone 16 Pro Max 256gb Tela original! Bat orig! 90% de efic!",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-tela-original-bat-orig-90-de-efic-1549998289",
-          "preco": 4299,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "4 de nov, 09:38",
-          "imagem": "https://img.olx.com.br/thumbs700x500/28/283637227332299.webp"
         },
         {
           "id": "1552445212",
@@ -2432,7 +2620,7 @@
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-1558134776",
           "preco": 4500,
           "localizacao": "Itajaí, Centro",
-          "data": "Hoje, 09:22",
+          "data": "Ontem, 09:22",
           "imagem": "https://img.olx.com.br/thumbs700x500/83/833605232745265.webp"
         },
         {
@@ -2499,13 +2687,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/58/587646345663773.webp"
         },
         {
-          "id": "1550241335",
-          "titulo": "iPhone 16 pro Max 256gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-1550241335",
-          "preco": 4700,
-          "localizacao": "Gaspar, Margem Esquerda",
-          "data": "4 de nov, 13:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/88/889637706041232.webp"
+          "id": "1557293661",
+          "titulo": "iPhone 16 pro max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-1557293661",
+          "preco": 4750,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "30 de nov, 16:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/22/225684345230863.webp"
         },
         {
           "id": "1555917160",
@@ -2515,6 +2703,15 @@
           "localizacao": "Florianópolis, Rio Vermelho",
           "data": "25 de nov, 14:01",
           "imagem": "https://img.olx.com.br/thumbs700x500/91/914666344645936.webp"
+        },
+        {
+          "id": "1558485042",
+          "titulo": "iPhone 16 Pro Max 256GB Natural Titanium - 90% Bateria - Impecável",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-256gb-natural-titanium-90-bateria-impecavel-1558485042",
+          "preco": 4799,
+          "localizacao": "Florianópolis, Campeche",
+          "data": "Hoje, 12:43",
+          "imagem": "https://img.olx.com.br/thumbs700x500/70/708677479240467.webp"
         },
         {
           "id": "1553883502",
@@ -2533,15 +2730,6 @@
           "localizacao": "Palhoça, Aririú",
           "data": "27 de nov, 15:17",
           "imagem": "https://img.olx.com.br/thumbs700x500/21/217635821428876.webp"
-        },
-        {
-          "id": "1554382556",
-          "titulo": "IPHONE 16 PRO MAX - LOJA FÍSICA",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-loja-fisica-1554382556",
-          "preco": 4899,
-          "localizacao": "Joinville, Centro",
-          "data": "19 de nov, 13:09",
-          "imagem": "https://img.olx.com.br/thumbs700x500/22/223697460437087.webp"
         },
         {
           "id": "1545953103",
@@ -2607,13 +2795,13 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/46/460676226853368.webp"
         },
         {
-          "id": "1557293661",
-          "titulo": "iPhone 16 pro max",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-1557293661",
+          "id": "1558149782",
+          "titulo": "VENDO iPhone 16 Pro Max -256GB Desert Titânio TODO ORIGINAL",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-16-pro-max-256gb-desert-titanio-todo-original-1558149782",
           "preco": 4950,
-          "localizacao": "Florianópolis, Ingleses",
-          "data": "30 de nov, 16:24",
-          "imagem": "https://img.olx.com.br/thumbs700x500/22/225684345230863.webp"
+          "localizacao": "Itajaí, Cordeiros",
+          "data": "Ontem, 12:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/71/710677596999428.webp"
         },
         {
           "id": "1556610683",
@@ -2652,12 +2840,21 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/97/977621221214289.webp"
         },
         {
+          "id": "1558555607",
+          "titulo": "?IPHONE 16 PRO MAX 256gb cor Natural?",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-256gb-cor-natural-1558555607",
+          "preco": 4999,
+          "localizacao": "São José, Kobrasol",
+          "data": "Hoje, 17:26",
+          "imagem": "https://img.olx.com.br/thumbs700x500/51/516671359731058.webp"
+        },
+        {
           "id": "1557846160",
           "titulo": "iPhone 16 Pro Max 256GB - Promoção - Lindo, todo original - Até 18x",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-256gb-promocao-lindo-todo-original-ate-18x-1557846160",
           "preco": 4999,
           "localizacao": "São José, Campinas",
-          "data": "Ontem, 11:08",
+          "data": "2 de dez, 11:08",
           "imagem": "https://img.olx.com.br/thumbs700x500/57/578637714027334.webp"
         },
         {
@@ -2695,24 +2892,6 @@
           "localizacao": "Florianópolis, Capoeiras",
           "data": "28 de nov, 21:31",
           "imagem": "https://img.olx.com.br/thumbs700x500/82/826685228867523.webp"
-        },
-        {
-          "id": "1555681328",
-          "titulo": "iPhone 16 Pro Max - 256gb! Bateria 90% Impecável.",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-bateria-90-impecavel-1555681328",
-          "preco": 4999,
-          "localizacao": "Joinville, Petrópolis",
-          "data": "24 de nov, 18:17",
-          "imagem": "https://img.olx.com.br/thumbs700x500/32/321665586920733.webp"
-        },
-        {
-          "id": "1550392719",
-          "titulo": "iPhone 16 Pro Max 256Gb - 90% Todo original",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-256gb-90-todo-original-1550392719",
-          "preco": 4999,
-          "localizacao": "Biguaçu, Beira Rio",
-          "data": "4 de nov, 23:09",
-          "imagem": "https://img.olx.com.br/thumbs700x500/72/725619460840419.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
@@ -2726,88 +2905,116 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/15/156697820267107.webp"
         },
         {
-          "id": "1557963003",
-          "titulo": "iPhone 16 pro max & 15",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-16-pro-max-15-1557963003",
-          "preco": 1000,
-          "localizacao": "Florianópolis, Centro",
-          "data": "Ontem, 15:02",
-          "imagem": "https://img.olx.com.br/thumbs700x500/50/504644719551049.webp"
-        },
-        {
           "id": "1556034647",
           "titulo": "iPhone 16 pro Max 256gb Desert",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-desert-1556034647",
-          "preco": 3750,
+          "preco": 3590,
           "localizacao": "Joinville, América",
           "data": "25 de nov, 22:18",
           "imagem": "https://img.olx.com.br/thumbs700x500/67/676671228937886.webp"
         }
       ],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1549998289",
+          "titulo": "iPhone 16 Pro Max 256gb Tela original! Bat orig! 90% de efic!",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-tela-original-bat-orig-90-de-efic-1549998289",
+          "preco": 4299,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "4 de nov, 09:38",
+          "imagem": "https://img.olx.com.br/thumbs700x500/28/283637227332299.webp"
+        },
+        {
+          "id": "1550241335",
+          "titulo": "iPhone 16 pro Max 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-16-pro-max-256gb-1550241335",
+          "preco": 4700,
+          "localizacao": "Gaspar, Margem Esquerda",
+          "data": "4 de nov, 13:39",
+          "imagem": "https://img.olx.com.br/thumbs700x500/88/889637706041232.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 17",
       "url": "https://www.olx.com.br/celulares/apple/iphone-17/256gb/estado-sc/norte-de-santa-catarina?q=iphone%2017&sp=1",
-      "totalAnuncios": 19,
+      "totalAnuncios": 43,
       "precoMinimo": 4000,
-      "precoMediano": 5250,
-      "precoMaximo": 8689,
+      "precoMediano": 5300,
+      "precoMaximo": 6488,
       "anuncios": [
         {
-          "id": "1554232552",
-          "titulo": "iPhone 17",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-1554232552",
-          "preco": 6488,
-          "localizacao": "Florianópolis, Rio Tavares",
-          "data": "Ontem, 13:02",
-          "imagem": "https://img.olx.com.br/thumbs700x500/86/866685704811178.webp"
-        },
-        {
-          "id": "1551176539",
-          "titulo": "iPhone 17 512GB lacrado - NF",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-512gb-lacrado-nf-1551176539",
-          "preco": 6550,
-          "localizacao": "Florianópolis, Abraão",
-          "data": "Ontem, 11:25",
-          "imagem": "https://img.olx.com.br/thumbs700x500/83/836630226856812.webp"
-        },
-        {
-          "id": "1558112896",
-          "titulo": "Iphone 17 novo 256gb",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-novo-256gb-1558112896",
-          "preco": 5299,
-          "localizacao": "Palhoça, Pachecos",
-          "data": "Hoje, 06:26",
-          "imagem": "https://img.olx.com.br/thumbs700x500/13/130609472113856.webp"
-        },
-        {
-          "id": "1558018299",
-          "titulo": "iPhone 17",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-1558018299",
-          "preco": 5000,
-          "localizacao": "Florianópolis, Centro",
-          "data": "Ontem, 18:30",
-          "imagem": "https://img.olx.com.br/thumbs700x500/91/910693479386275.webp"
-        },
-        {
-          "id": "1557964037",
-          "titulo": "IPHONE 17 256GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-1557964037",
+          "id": "1556897741",
+          "titulo": "iPhone 17 256gb 100% bateria 5 meses de uso",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-100-bateria-5-meses-de-uso-1556897741",
           "preco": 4000,
-          "localizacao": "Joinville, Saguaçu",
-          "data": "Ontem, 15:04",
-          "imagem": "https://img.olx.com.br/thumbs700x500/11/117698839179750.webp"
+          "localizacao": "São José, Campinas",
+          "data": "28 de nov, 20:27",
+          "imagem": "https://img.olx.com.br/thumbs700x500/30/309673705133989.webp"
         },
         {
-          "id": "1555916722",
-          "titulo": "iPhone lacrado 17 pró",
-          "link": "https://sc.olx.com.br/oeste-de-santa-catarina/celulares/iphone-lacrado-17-pro-1555916722",
-          "preco": 8200,
-          "localizacao": "Xaxim",
-          "data": "25 de nov, 15:37",
-          "imagem": "https://img.olx.com.br/thumbs700x500/53/531628340414666.webp"
+          "id": "1556505326",
+          "titulo": "iPhone 17 cor branca 256GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-cor-branca-256gb-1556505326",
+          "preco": 4100,
+          "localizacao": "Joinville, Iririú",
+          "data": "Hoje, 11:36",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/149616237291970.webp"
+        },
+        {
+          "id": "1558080307",
+          "titulo": "iPhone 17 256GB Impecável e Completo na Caixa - Preço de Desapego Para Vender Rápido!",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-impecavel-e-completo-na-caixa-preco-de-desapego-para-vender-rapido-1558080307",
+          "preco": 4200,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "Ontem, 00:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/26/267631476179971.webp"
+        },
+        {
+          "id": "1557798638",
+          "titulo": "iPHONE 17 256GB NA GARANTIA ATÉ FEVEREIRO 2027",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-na-garantia-ate-fevereiro-2027-1557798638",
+          "preco": 4399,
+          "localizacao": "São José, Kobrasol",
+          "data": "2 de dez, 08:21",
+          "imagem": "https://img.olx.com.br/thumbs700x500/94/942624352808908.webp"
+        },
+        {
+          "id": "1555120135",
+          "titulo": "iPhone 17 - 256GB | Excelente Oportunidade!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-excelente-oportunidade-1555120135",
+          "preco": 4400,
+          "localizacao": "São José, Kobrasol",
+          "data": "28 de nov, 16:28",
+          "imagem": "https://img.olx.com.br/thumbs700x500/11/114658462359783.webp"
+        },
+        {
+          "id": "1551668133",
+          "titulo": "iPhone 17 256 Gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256-gb-1551668133",
+          "preco": 4400,
+          "localizacao": "Palhoça, Passa Vinte",
+          "data": "10 de nov, 07:03",
+          "imagem": "https://img.olx.com.br/thumbs700x500/28/281681345629669.webp"
+        },
+        {
+          "id": "1558080028",
+          "titulo": "iPhone 17 256GB Todo Original - Estado de Novo, Garantia Apple! Preço de Desapego",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-todo-original-estado-de-novo-garantia-apple-preco-de-desapego-1558080028",
+          "preco": 4699,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "Ontem, 00:03",
+          "imagem": "https://img.olx.com.br/thumbs700x500/35/354658710787907.webp"
+        },
+        {
+          "id": "1552487525",
+          "titulo": "iPhone 17 256Gb - Bateria 100%",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-bateria-100-1552487525",
+          "preco": 4699,
+          "localizacao": "Biguaçu, Beira Rio",
+          "data": "12 de nov, 19:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/13/134613823587580.webp"
         },
         {
           "id": "1553801303",
@@ -2819,6 +3026,60 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/98/980694466379510.webp"
         },
         {
+          "id": "1552586364",
+          "titulo": "iPhone 17 256gb Lilás - Garantia Apple até Maio 2027! Oportunidade única!! Zero",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-lilas-garantia-apple-ate-maio-2027-oportunidade-unica-zero-1552586364",
+          "preco": 4799,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "13 de nov, 08:34",
+          "imagem": "https://img.olx.com.br/thumbs700x500/93/938661588842188.webp"
+        },
+        {
+          "id": "1552086359",
+          "titulo": "IPHONE 17 256G",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256g-1552086359",
+          "preco": 4799,
+          "localizacao": "Palhoça, Pagani",
+          "data": "11 de nov, 15:21",
+          "imagem": "https://img.olx.com.br/thumbs700x500/64/648648221360146.webp"
+        },
+        {
+          "id": "1557361643",
+          "titulo": "iPhone 17 256 GB",
+          "link": "https://sc.olx.com.br/oeste-de-santa-catarina/celulares/iphone-17-256-gb-1557361643",
+          "preco": 4800,
+          "localizacao": "Curitibanos",
+          "data": "30 de nov, 21:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/581652344947663.webp"
+        },
+        {
+          "id": "1555991510",
+          "titulo": "iPhone 17 256gb Preto - Impecável!! Muito lindo! Bateria 94%",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-preto-impecavel-muito-lindo-bateria-94-1555991510",
+          "preco": 4899,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "25 de nov, 18:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/26/261627460753420.webp"
+        },
+        {
+          "id": "1558512153",
+          "titulo": "iPhone 17 256gb branco",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-branco-1558512153",
+          "preco": 4980,
+          "localizacao": "Blumenau, Velha",
+          "data": "Hoje, 14:31",
+          "imagem": "https://img.olx.com.br/thumbs700x500/43/431644714562739.webp"
+        },
+        {
+          "id": "1554437710",
+          "titulo": "IPHONE 17 azul-névoa 256 GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-azul-nevoa-256-gb-1554437710",
+          "preco": 4990,
+          "localizacao": "Blumenau, Velha",
+          "data": "19 de nov, 15:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/11/112627466646225.webp"
+        },
+        {
           "id": "1557647724",
           "titulo": "iPhone 17 256GB Bateria 100%",
           "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-bateria-100-1557647724",
@@ -2828,67 +3089,193 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/82/821655958253151.webp"
         },
         {
-          "id": "1558080307",
-          "titulo": "iPhone 17 256GB Impecável e Completo na Caixa - Preço de Desapego Para Vender Rápido!",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-impecavel-e-completo-na-caixa-preco-de-desapego-para-vender-rapido-1558080307",
-          "preco": 4200,
+          "id": "1558444617",
+          "titulo": "iphone 17/256GB saúde da bateria em 100%",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-saude-da-bateria-em-100-1558444617",
+          "preco": 5000,
           "localizacao": "Balneário Camboriú, Centro",
-          "data": "Hoje, 00:05",
-          "imagem": "https://img.olx.com.br/thumbs700x500/26/267631476179971.webp"
+          "data": "Hoje, 11:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/50/503691114106544.webp"
         },
         {
-          "id": "1558080028",
-          "titulo": "iPhone 17 256GB Todo Original - Estado de Novo, Garantia Apple! Preço de Desapego",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-todo-original-estado-de-novo-garantia-apple-preco-de-desapego-1558080028",
-          "preco": 4699,
+          "id": "1551385301",
+          "titulo": "iPhone 17",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-1551385301",
+          "preco": 5000,
+          "localizacao": "Barra Velha",
+          "data": "9 de nov, 05:54",
+          "imagem": "https://img.olx.com.br/thumbs700x500/41/418634828188527.webp"
+        },
+        {
+          "id": "1550792240",
+          "titulo": "iPhone 17 256GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-1550792240",
+          "preco": 5098,
           "localizacao": "Balneário Camboriú, Centro",
-          "data": "Hoje, 00:03",
-          "imagem": "https://img.olx.com.br/thumbs700x500/35/354658710787907.webp"
+          "data": "6 de nov, 10:37",
+          "imagem": "https://img.olx.com.br/thumbs700x500/55/553640348699627.webp"
         },
         {
-          "id": "1556505326",
-          "titulo": "iPhone 17 cor branca 256GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-cor-branca-256gb-1556505326",
-          "preco": 4100,
-          "localizacao": "Joinville, Iririú",
-          "data": "1 de dez, 11:37",
-          "imagem": "https://img.olx.com.br/thumbs700x500/14/149616237291970.webp"
+          "id": "1556563788",
+          "titulo": "iPhone 17 256gb Branco - Garantia Apple até Maio/27!! Bateria 98% todo original!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-branco-garantia-apple-ate-maio-27-bateria-98-todo-original-1556563788",
+          "preco": 5099,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "27 de nov, 15:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/12/122660827047196.webp"
         },
         {
-          "id": "1557604447",
-          "titulo": "IPHONE 17 256GB LACRADO",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-lacrado-1557604447",
-          "preco": 5499,
-          "localizacao": "Criciúma, São João",
-          "data": "1 de dez, 16:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/34/348694715672625.webp"
-        },
-        {
-          "id": "1557361643",
-          "titulo": "iPhone 17 256 GB",
-          "link": "https://sc.olx.com.br/oeste-de-santa-catarina/celulares/iphone-17-256-gb-1557361643",
+          "id": "1555410540",
+          "titulo": "Iphone 17 preto | 256gb | Excelente Oportunidade",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-preto-256gb-excelente-oportunidade-1555410540",
           "preco": 5100,
-          "localizacao": "Curitibanos",
-          "data": "30 de nov, 21:05",
-          "imagem": "https://img.olx.com.br/thumbs700x500/58/581652344947663.webp"
+          "localizacao": "Florianópolis, São João do Rio Vermelho",
+          "data": "23 de nov, 18:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/36/366633463614223.webp"
+        },
+        {
+          "id": "1557259116",
+          "titulo": "IPHONE 17 - 256Gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-1557259116",
+          "preco": 5300,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "30 de nov, 14:38",
+          "imagem": "https://img.olx.com.br/thumbs700x500/68/680600349242064.webp"
+        },
+        {
+          "id": "1553306310",
+          "titulo": "iPhone 17 256gb preto",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-preto-1553306310",
+          "preco": 5350,
+          "localizacao": "Blumenau, Vila Nova",
+          "data": "16 de nov, 08:19",
+          "imagem": "https://img.olx.com.br/thumbs700x500/99/997631469436846.webp"
+        },
+        {
+          "id": "1553647785",
+          "titulo": "IPHONE 17 256GB seminovo PARCELA NO BOLETO ATÉ 24x",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-seminovo-parcela-no-boleto-ate-24x-1553647785",
+          "preco": 5390,
+          "localizacao": "Florianópolis, Centro",
+          "data": "17 de nov, 10:27",
+          "imagem": "https://img.olx.com.br/thumbs700x500/57/572658948439333.webp"
+        },
+        {
+          "id": "1554827729",
+          "titulo": "iPhone 17 256gb Anatel (chip físico) branco/preto (com nota fiscal) - 1 ano garantia.",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-anatel-chip-fisico-branco-preto-com-nota-fiscal-1-ano-garantia-1554827729",
+          "preco": 5399,
+          "localizacao": "Jaraguá do Sul, Centro",
+          "data": "21 de nov, 11:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/48/488650943337523.webp"
+        },
+        {
+          "id": "1557516628",
+          "titulo": "iPhone 17 256gb com melhor preço de FLORIPA",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-com-melhor-preco-de-floripa-1557516628",
+          "preco": 5499,
+          "localizacao": "São José, Kobrasol",
+          "data": "1 de dez, 11:30",
+          "imagem": "https://img.olx.com.br/thumbs700x500/55/550625110042104.webp"
+        },
+        {
+          "id": "1552934922",
+          "titulo": "Novo! Iphone 17 256gb preto anatel + NF nacional",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/novo-iphone-17-256gb-preto-anatel-nf-nacional-1552934922",
+          "preco": 5499,
+          "localizacao": "Joinville, Jardim Iririú",
+          "data": "14 de nov, 18:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/47/471645348222192.webp"
+        },
+        {
+          "id": "1558112896",
+          "titulo": "Iphone 17 novo 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-novo-256gb-1558112896",
+          "preco": 5500,
+          "localizacao": "Palhoça, Pachecos",
+          "data": "Ontem, 06:26",
+          "imagem": "https://img.olx.com.br/thumbs700x500/13/130609472113856.webp"
+        },
+        {
+          "id": "1554229403",
+          "titulo": "iPhone 17 256GB Preto - Lacrado",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-preto-lacrado-1554229403",
+          "preco": 5500,
+          "localizacao": "São José, Barreiros",
+          "data": "18 de nov, 19:51",
+          "imagem": "https://img.olx.com.br/thumbs700x500/82/829610589651437.webp"
+        },
+        {
+          "id": "1558233421",
+          "titulo": "LACRADO - IPHONE 17 256GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/lacrado-iphone-17-256gb-1558233421",
+          "preco": 5690,
+          "localizacao": "Garopaba",
+          "data": "Ontem, 15:22",
+          "imagem": "https://img.olx.com.br/thumbs700x500/54/543615114196301.webp"
+        },
+        {
+          "id": "1538253853",
+          "titulo": "iphone 17 256gb novo lacrado na caixa 1 ano de garantia Apple",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-novo-lacrado-na-caixa-1-ano-de-garantia-apple-1538253853",
+          "preco": 5699,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "30 de nov, 06:48",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/397634204669594.webp"
+        },
+        {
+          "id": "1550923690",
+          "titulo": "iPhone 17 256GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-1550923690",
+          "preco": 5750,
+          "localizacao": "Joinville, Jarivatuba",
+          "data": "6 de nov, 19:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/13/137665224627878.webp"
+        },
+        {
+          "id": "1558247980",
+          "titulo": "iPhone 17 - 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-1558247980",
+          "preco": 5799,
+          "localizacao": "São José, Areias",
+          "data": "Ontem, 16:11",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/739628352530425.webp"
+        },
+        {
+          "id": "1558217631",
+          "titulo": "iPhone 17 256gb NOVO",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-novo-1558217631",
+          "preco": 5799,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "Ontem, 14:31",
+          "imagem": "https://img.olx.com.br/thumbs700x500/35/359626596419558.webp"
+        },
+        {
+          "id": "1515939406",
+          "titulo": "iPhone 17 256gb NOVO Lacrado na Caixa um ano de garantia em até 21x c/ taxas",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-novo-lacrado-na-caixa-um-ano-de-garantia-em-ate-21x-c-taxas-1515939406",
+          "preco": 5799,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "12 de nov, 08:49",
+          "imagem": "https://img.olx.com.br/thumbs700x500/41/417631666587187.webp"
+        },
+        {
+          "id": "1551465052",
+          "titulo": "iPhone 17 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-1551465052",
+          "preco": 5899,
+          "localizacao": "Jaraguá do Sul, São Luís",
+          "data": "9 de nov, 12:39",
+          "imagem": "https://img.olx.com.br/thumbs700x500/41/414606342384186.webp"
         },
         {
           "id": "1522788614",
           "titulo": "iPhone 17 256gb NOVOS LACRADOS",
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-novos-lacrados-1522788614",
-          "preco": 6499,
+          "preco": 5999,
           "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 21:22",
+          "data": "2 de dez, 21:22",
           "imagem": "https://img.olx.com.br/thumbs700x500/90/900659780627980.webp"
-        },
-        {
-          "id": "1557980206",
-          "titulo": "iPhone 17 Promax 1tb Seminovo",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-promax-1tb-seminovo-1557980206",
-          "preco": 8689,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 16:59",
-          "imagem": "https://img.olx.com.br/thumbs700x500/69/693661237574545.webp"
         },
         {
           "id": "1557908372",
@@ -2896,93 +3283,175 @@
           "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-novos-lacrado-pronta-entrega-em-ate-21x-no-cartao-barbada-1557908372",
           "preco": 5999,
           "localizacao": "Florianópolis, Coqueiros",
-          "data": "Ontem, 12:52",
+          "data": "2 de dez, 12:52",
           "imagem": "https://img.olx.com.br/thumbs700x500/23/237628713738471.webp"
         },
         {
-          "id": "1557798638",
-          "titulo": "iPHONE 17 256GB NA GARANTIA ATÉ FEVEREIRO 2027",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-na-garantia-ate-fevereiro-2027-1557798638",
-          "preco": 4399,
+          "id": "1548306832",
+          "titulo": "iPhone 17 256gb branco - novos lacrado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-branco-novos-lacrado-1548306832",
+          "preco": 5999,
           "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 08:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/94/942624352808908.webp"
+          "data": "19 de nov, 13:28",
+          "imagem": "https://img.olx.com.br/thumbs700x500/54/545682573358516.webp"
         },
         {
-          "id": "1557086335",
-          "titulo": "iphone 17 256GB/ 100% bateria",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-256gb-100-bateria-1557086335",
-          "preco": 5250,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "29 de nov, 19:47",
-          "imagem": "https://img.olx.com.br/thumbs700x500/47/477634584338093.webp"
+          "id": "1471993049",
+          "titulo": "iPhone 17 256gb Lavender NOVOS LACRADOS",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256gb-lavender-novos-lacrados-1471993049",
+          "preco": 5999,
+          "localizacao": "São José, Kobrasol",
+          "data": "13 de nov, 16:13",
+          "imagem": "https://img.olx.com.br/thumbs700x500/82/823627190575633.webp"
         },
         {
-          "id": "1557030451",
-          "titulo": "Iphone 17 novo na caixa, com NF e Garantia",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-novo-na-caixa-com-nf-e-garantia-1557030451",
-          "preco": 5699,
-          "localizacao": "Criciúma, São João",
-          "data": "29 de nov, 14:10",
-          "imagem": "https://img.olx.com.br/thumbs700x500/15/151690464462651.webp"
+          "id": "1551030708",
+          "titulo": "iPhone 17 256 gb  lacrado",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-256-gb-lacrado-1551030708",
+          "preco": 5999,
+          "localizacao": "Florianópolis, Capoeiras",
+          "data": "7 de nov, 09:49",
+          "imagem": "https://img.olx.com.br/thumbs700x500/81/817608342543007.webp"
+        },
+        {
+          "id": "1555670157",
+          "titulo": "iPhone 17 Novo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-novo-1555670157",
+          "preco": 6000,
+          "localizacao": "Florianópolis, Rio Tavares",
+          "data": "24 de nov, 17:35",
+          "imagem": "https://img.olx.com.br/thumbs700x500/36/367651341746342.webp"
+        },
+        {
+          "id": "1554232552",
+          "titulo": "iPhone 17",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-1554232552",
+          "preco": 6488,
+          "localizacao": "Florianópolis, Rio Tavares",
+          "data": "2 de dez, 13:02",
+          "imagem": "https://img.olx.com.br/thumbs700x500/86/866685704811178.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1550251112",
+          "titulo": "iPhone 17",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-1550251112",
+          "preco": 4800,
+          "localizacao": "Biguaçu, Jardim Janaína",
+          "data": "4 de nov, 14:18",
+          "imagem": "https://img.olx.com.br/thumbs700x500/45/458674820838417.webp"
+        },
+        {
+          "id": "1550004367",
+          "titulo": "Vende iPhone 17 normal 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vende-iphone-17-normal-256gb-1550004367",
+          "preco": 4800,
+          "localizacao": "Joinville, Aventureiro",
+          "data": "4 de nov, 11:01",
+          "imagem": "https://img.olx.com.br/thumbs700x500/99/998637107555737.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 17 Pro",
       "url": "https://www.olx.com.br/celulares/apple/iphone-17-pro/256gb/estado-sc/norte-de-santa-catarina?q=iphone%2017&sp=1",
-      "totalAnuncios": 7,
-      "precoMinimo": 5499,
-      "precoMediano": 6790,
-      "precoMaximo": 7699,
+      "totalAnuncios": 34,
+      "precoMinimo": 6000,
+      "precoMediano": 6849.5,
+      "precoMaximo": 8200,
       "anuncios": [
         {
-          "id": "1557984491",
-          "titulo": "!Oportunidade! iPhone 17 pro 256GB",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/oportunidade-iphone-17-pro-256gb-1557984491",
-          "preco": 5499,
-          "localizacao": "Florianópolis, João Paulo",
-          "data": "Ontem, 16:15",
-          "imagem": "https://img.olx.com.br/thumbs700x500/80/803655359447300.webp"
-        },
-        {
-          "id": "1544005455",
-          "titulo": "iPhone 17 Pro 256 GB",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256-gb-1544005455",
-          "preco": 7200,
+          "id": "1558292808",
+          "titulo": "iPhone 17 PRO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-1558292808",
+          "preco": 6000,
           "localizacao": "Florianópolis, Barra da Lagoa",
-          "data": "30 de nov, 13:20",
-          "imagem": "https://img.olx.com.br/thumbs700x500/94/947682456794548.webp"
+          "data": "Ontem, 19:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/73/737602478991303.webp"
         },
         {
-          "id": "1551127928",
-          "titulo": "Vendo iPhone 17 Pro com 256 GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-17-pro-com-256-gb-1551127928",
-          "preco": 6790,
-          "localizacao": "Barra Velha",
-          "data": "7 de nov, 18:21",
-          "imagem": "https://img.olx.com.br/thumbs700x500/20/208660828082939.webp"
+          "id": "1552147715",
+          "titulo": "Vendo IPhone 17 pro Silver",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-17-pro-silver-1552147715",
+          "preco": 6100,
+          "localizacao": "Florianópolis, Carvoeira",
+          "data": "11 de nov, 19:23",
+          "imagem": "https://img.olx.com.br/thumbs700x500/80/807658948827765.webp"
         },
         {
-          "id": "1557857368",
-          "titulo": "Iphone 17 Pro 256GB Laranja NOVO",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-laranja-novo-1557857368",
-          "preco": 7590,
-          "localizacao": "Blumenau, Itoupava Norte",
-          "data": "Ontem, 13:15",
-          "imagem": "https://img.olx.com.br/thumbs700x500/20/201633470428002.webp"
+          "id": "1551123014",
+          "titulo": "iPhone 17 pro 256 GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256-gb-1551123014",
+          "preco": 6100,
+          "localizacao": "Joinville, Petrópolis",
+          "data": "7 de nov, 17:01",
+          "imagem": "https://img.olx.com.br/thumbs700x500/31/314650465905133.webp"
         },
         {
-          "id": "1471461651",
-          "titulo": "Iphone 17 Pro novo. Ler anúncio!",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-novo-ler-anuncio-1471461651",
-          "preco": 7699,
-          "localizacao": "Itajaí, Vila Operária",
-          "data": "30 de nov, 14:56",
-          "imagem": "https://img.olx.com.br/thumbs700x500/39/396615363281077.webp"
+          "id": "1556211881",
+          "titulo": "iPhone 17 Pro 256gb Laranja - Bateria 97% todo original! Impecável!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-laranja-bateria-97-todo-original-impecavel-1556211881",
+          "preco": 6199,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "26 de nov, 14:14",
+          "imagem": "https://img.olx.com.br/thumbs700x500/44/442669704691712.webp"
+        },
+        {
+          "id": "1555932074",
+          "titulo": "Iphone 17 Pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-1555932074",
+          "preco": 6200,
+          "localizacao": "São José, Flor de Nápolis",
+          "data": "25 de nov, 15:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/19/192694223798608.webp"
+        },
+        {
+          "id": "1551178089",
+          "titulo": "IPhone 17 pro laranja 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-laranja-256gb-1551178089",
+          "preco": 6200,
+          "localizacao": "Itapema, Morretes",
+          "data": "7 de nov, 23:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/30/303605469656802.webp"
+        },
+        {
+          "id": "1556954051",
+          "titulo": "iPhone 17 pro 256gb - impecável",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-impecavel-1556954051",
+          "preco": 6300,
+          "localizacao": "Blumenau, Salto do Norte",
+          "data": "29 de nov, 06:55",
+          "imagem": "https://img.olx.com.br/thumbs700x500/32/328649823620215.webp"
+        },
+        {
+          "id": "1555749098",
+          "titulo": "iPhone 17 Pro 256gb com apenas um mês de uso",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-com-apenas-um-mes-de-uso-1555749098",
+          "preco": 6450,
+          "localizacao": "São José, Kobrasol",
+          "data": "24 de nov, 22:18",
+          "imagem": "https://img.olx.com.br/thumbs700x500/16/161629344777361.webp"
+        },
+        {
+          "id": "1558299428",
+          "titulo": "iPhone 17 pro azul",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-azul-1558299428",
+          "preco": 6499,
+          "localizacao": "Florianópolis, Campeche",
+          "data": "Ontem, 20:02",
+          "imagem": "https://img.olx.com.br/thumbs700x500/32/325664715842457.webp"
+        },
+        {
+          "id": "1552134863",
+          "titulo": "iPhone 17 Pro 256GB Prata - Impecável - Completo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-prata-impecavel-completo-1552134863",
+          "preco": 6499,
+          "localizacao": "Florianópolis, Córrego Grande",
+          "data": "11 de nov, 18:28",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/390600705821978.webp"
         },
         {
           "id": "1557104219",
@@ -2994,89 +3463,297 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/64/643680340395450.webp"
         },
         {
-          "id": "1556954051",
-          "titulo": "iPhone 17 pro 256gb - impecável",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-impecavel-1556954051",
-          "preco": 6300,
-          "localizacao": "Blumenau, Salto do Norte",
-          "data": "29 de nov, 06:55",
-          "imagem": "https://img.olx.com.br/thumbs700x500/32/328649823620215.webp"
+          "id": "1556528669",
+          "titulo": "iphone 17 pro 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-1556528669",
+          "preco": 6500,
+          "localizacao": "Blumenau, Itoupava Norte",
+          "data": "27 de nov, 13:41",
+          "imagem": "https://img.olx.com.br/thumbs700x500/86/865612462970168.webp"
+        },
+        {
+          "id": "1551507088",
+          "titulo": "iPhone 17 PRO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-1551507088",
+          "preco": 6599,
+          "localizacao": "Florianópolis, Centro",
+          "data": "9 de nov, 15:09",
+          "imagem": "https://img.olx.com.br/thumbs700x500/80/806613587313654.webp"
+        },
+        {
+          "id": "1553653735",
+          "titulo": "iPhone 17 pro 256 g",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256-g-1553653735",
+          "preco": 6600,
+          "localizacao": "Florianópolis, Ingleses do Rio Vermelho",
+          "data": "21 de nov, 10:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/50/501683700062273.webp"
+        },
+        {
+          "id": "1551870081",
+          "titulo": "NOVO! Apple iPhone 17 Pro, 256 GB, Cosmic Orange, eSIM",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/novo-apple-iphone-17-pro-256-gb-cosmic-orange-esim-1551870081",
+          "preco": 6600,
+          "localizacao": "Florianópolis, Ingleses do Rio Vermelho",
+          "data": "10 de nov, 19:51",
+          "imagem": "https://img.olx.com.br/thumbs700x500/84/847689220559109.webp"
+        },
+        {
+          "id": "1551127928",
+          "titulo": "Vendo iPhone 17 Pro com 256 GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-17-pro-com-256-gb-1551127928",
+          "preco": 6790,
+          "localizacao": "Barra Velha",
+          "data": "7 de nov, 18:21",
+          "imagem": "https://img.olx.com.br/thumbs700x500/20/208660828082939.webp"
+        },
+        {
+          "id": "1552201305",
+          "titulo": "iPhone 17 Pro Silver IMPECÁVEL",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-silver-impecavel-1552201305",
+          "preco": 6799,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "12 de nov, 00:20",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/587687226549069.webp"
+        },
+        {
+          "id": "1555570682",
+          "titulo": "Celular iPhone 17 pro 256g",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/celular-iphone-17-pro-256g-1555570682",
+          "preco": 6900,
+          "localizacao": "São José, Campinas",
+          "data": "24 de nov, 11:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/99/992659941805843.webp"
+        },
+        {
+          "id": "1555164727",
+          "titulo": "iPhone 17 Pro 256GB - Azul | Seminovo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-azul-seminovo-1555164727",
+          "preco": 6900,
+          "localizacao": "Criciúma, Jardim Maristela",
+          "data": "22 de nov, 21:10",
+          "imagem": "https://img.olx.com.br/thumbs700x500/89/899680220595598.webp"
+        },
+        {
+          "id": "1555247018",
+          "titulo": "IPHONE 17 PRO 256GB - OPORTUNIDADE IMPERDÍVEL!  ESTADO DE NOVO!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-oportunidade-imperdivel-estado-de-novo-1555247018",
+          "preco": 6990,
+          "localizacao": "Biguaçu, Bom Viver",
+          "data": "23 de nov, 09:49",
+          "imagem": "https://img.olx.com.br/thumbs700x500/84/840692225912818.webp"
+        },
+        {
+          "id": "1552548207",
+          "titulo": "iPhone 17 PRO 256gb LACRADO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-lacrado-1552548207",
+          "preco": 7000,
+          "localizacao": "Palhoça, São Sebastião",
+          "data": "Hoje, 07:58",
+          "imagem": "https://img.olx.com.br/thumbs700x500/79/792664462982250.webp"
+        },
+        {
+          "id": "1544005455",
+          "titulo": "iPhone 17 Pro 256 GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256-gb-1544005455",
+          "preco": 7200,
+          "localizacao": "Florianópolis, Barra da Lagoa",
+          "data": "30 de nov, 13:20",
+          "imagem": "https://img.olx.com.br/thumbs700x500/94/947682456794548.webp"
+        },
+        {
+          "id": "1554811703",
+          "titulo": "iPhone 17 pro",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-1554811703",
+          "preco": 7300,
+          "localizacao": "Palhoça, Ponte do Imaruim",
+          "data": "21 de nov, 09:33",
+          "imagem": "https://img.olx.com.br/thumbs700x500/96/962661349552925.webp"
+        },
+        {
+          "id": "1515073243",
+          "titulo": "iPhone 17 Pro 256gb Lacrado",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-lacrado-1515073243",
+          "preco": 7389,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "25 de nov, 21:49",
+          "imagem": "https://img.olx.com.br/thumbs700x500/75/750624540761780.webp"
+        },
+        {
+          "id": "1553774477",
+          "titulo": "iPhone 17 Pro Silver",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-silver-1553774477",
+          "preco": 7390,
+          "localizacao": "São José, Roçado",
+          "data": "17 de nov, 16:42",
+          "imagem": "https://img.olx.com.br/thumbs700x500/41/416626349075137.webp"
+        },
+        {
+          "id": "1543811805",
+          "titulo": "iPhone 17 Pro novo, lacrado na caixa.1 ano de garantia após ativação!",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-novo-lacrado-na-caixa-1-ano-de-garantia-apos-ativacao-1543811805",
+          "preco": 7499,
+          "localizacao": "Balneário Camboriú, Centro",
+          "data": "21 de nov, 09:39",
+          "imagem": "https://img.olx.com.br/thumbs700x500/89/894680570643041.webp"
+        },
+        {
+          "id": "1516225190",
+          "titulo": "iPhone 17 Pro 256gb TODAS AS CORES",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-todas-as-cores-1516225190",
+          "preco": 7499,
+          "localizacao": "São José, Kobrasol",
+          "data": "16 de nov, 20:52",
+          "imagem": "https://img.olx.com.br/thumbs700x500/14/148619183530677.webp"
+        },
+        {
+          "id": "1558544990",
+          "titulo": "iPhone 17 pro 265gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-265gb-1558544990",
+          "preco": 7500,
+          "localizacao": "São José, Ipiranga",
+          "data": "Hoje, 16:39",
+          "imagem": "https://img.olx.com.br/thumbs700x500/18/181608837722879.webp"
+        },
+        {
+          "id": "1547257818",
+          "titulo": "iPhone 17 pro 256 gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256-gb-1547257818",
+          "preco": 7500,
+          "localizacao": "Içara, Nossa Senhora de Fátima",
+          "data": "6 de nov, 12:52",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/586694330409835.webp"
+        },
+        {
+          "id": "1557857368",
+          "titulo": "Iphone 17 Pro 256GB Laranja NOVO",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-256gb-laranja-novo-1557857368",
+          "preco": 7590,
+          "localizacao": "Blumenau, Itoupava Norte",
+          "data": "2 de dez, 13:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/20/201633470428002.webp"
+        },
+        {
+          "id": "1546322205",
+          "titulo": "iPhone 17 Pro 256gb todas as cores!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-todas-as-cores-1546322205",
+          "preco": 7699,
+          "localizacao": "São José, Kobrasol",
+          "data": "2 de dez, 14:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/19/191680334211749.webp"
+        },
+        {
+          "id": "1543110392",
+          "titulo": "iPhone 17 Pro 256gb azul - Novos lacrados!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-azul-novos-lacrados-1543110392",
+          "preco": 7699,
+          "localizacao": "São José, Kobrasol",
+          "data": "25 de nov, 17:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/11/118690216398990.webp"
+        },
+        {
+          "id": "1553314261",
+          "titulo": "iPhone 17 Pro 256GB, Laranja-cósmico, modelo A3523. (Apenas venda)",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256gb-laranja-cosmico-modelo-a3523-apenas-venda-1553314261",
+          "preco": 7807,
+          "localizacao": "Criciúma, Michel",
+          "data": "16 de nov, 11:18",
+          "imagem": "https://img.olx.com.br/thumbs700x500/37/373617222207307.webp"
+        },
+        {
+          "id": "1555915516",
+          "titulo": "iPhone 17 pro lacrado na caixa",
+          "link": "https://sc.olx.com.br/oeste-de-santa-catarina/celulares/iphone-17-pro-lacrado-na-caixa-1555915516",
+          "preco": 8200,
+          "localizacao": "Xaxim",
+          "data": "25 de nov, 15:34",
+          "imagem": "https://img.olx.com.br/thumbs700x500/90/908687709890705.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [],
-      "anunciosMaisAntigosQue30Dias": [],
+      "anunciosMaisAntigosQue30Dias": [
+        {
+          "id": "1550183490",
+          "titulo": "iPhone 17 Pro 256g (usado)",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256g-usado-1550183490",
+          "preco": 6500,
+          "localizacao": "Araranguá, Polícia Rodoviária",
+          "data": "4 de nov, 11:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/40/408613461657434.webp"
+        },
+        {
+          "id": "1550315368",
+          "titulo": "iPhone 17 pro 256 gb todo original",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-256-gb-todo-original-1550315368",
+          "preco": 6800,
+          "localizacao": "Florianópolis, Ingleses do Rio Vermelho",
+          "data": "4 de nov, 18:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/36/368645587496628.webp"
+        }
+      ],
       "anunciosDataNaoReconhecida": []
     },
     {
       "modelo": "iPhone 17 Pro Max",
       "url": "https://www.olx.com.br/celulares/apple/iphone-17-pro-max/256gb/estado-sc/norte-de-santa-catarina?q=iphone%2017&sp=1",
-      "totalAnuncios": 20,
+      "totalAnuncios": 43,
       "precoMinimo": 5999,
-      "precoMediano": 7000,
-      "precoMaximo": 9000,
+      "precoMediano": 6700,
+      "precoMaximo": 6950,
       "anuncios": [
         {
-          "id": "1558007723",
-          "titulo": "iPhone 17 Pro Max 256GB - Azul Deep Blue | Impecável",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-azul-deep-blue-impecavel-1558007723",
-          "preco": 6950,
-          "localizacao": "São José, Kobrasol",
-          "data": "Ontem, 17:44",
-          "imagem": "https://img.olx.com.br/thumbs700x500/27/272657470682514.webp"
+          "id": "1551573637",
+          "titulo": "iPhone 17 Pro Max 256GB Laranja ? Estado de Novo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-laranja-estado-de-novo-1551573637",
+          "preco": 5999,
+          "localizacao": "Florianópolis, Alto Ribeirão",
+          "data": "Hoje, 13:58",
+          "imagem": "https://img.olx.com.br/thumbs700x500/48/480627225723366.webp"
         },
         {
-          "id": "1557925808",
-          "titulo": "iPhone 17 pro Max",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1557925808",
+          "id": "1551274832",
+          "titulo": "iPhone 17 pro max oportunidade",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-oportunidade-1551274832",
+          "preco": 5999,
+          "localizacao": "Joinville, Parque Guarani",
+          "data": "8 de nov, 14:32",
+          "imagem": "https://img.olx.com.br/thumbs700x500/78/789624228467799.webp"
+        },
+        {
+          "id": "1553435244",
+          "titulo": "iPhone 17 pro max 256g",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256g-1553435244",
           "preco": 6000,
-          "localizacao": "Florianópolis, Morro das Pedras",
-          "data": "Ontem, 13:36",
-          "imagem": "https://img.olx.com.br/thumbs700x500/34/341649359009267.webp"
+          "localizacao": "Florianópolis, Saco dos Limões",
+          "data": "16 de nov, 14:22",
+          "imagem": "https://img.olx.com.br/thumbs700x500/81/819695587750166.webp"
         },
         {
-          "id": "1556809779",
-          "titulo": "iPhone 17 Pro Max",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1556809779",
-          "preco": 8899,
-          "localizacao": "Florianópolis, Rio Tavares",
-          "data": "28 de nov, 12:35",
-          "imagem": "https://img.olx.com.br/thumbs700x500/49/492651822243311.webp"
+          "id": "1555308595",
+          "titulo": "iPhone 17 pro max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1555308595",
+          "preco": 6200,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "23 de nov, 13:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/51/513609705209952.webp"
         },
         {
-          "id": "1556521752",
-          "titulo": "iPhone 17 Pro Max 1TB Laranja Cósmico - Impecável",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1tb-laranja-cosmico-impecavel-1556521752",
-          "preco": 9000,
-          "localizacao": "Tubarão, Vila Moema",
-          "data": "27 de nov, 13:11",
-          "imagem": "https://img.olx.com.br/thumbs700x500/37/375631944019817.webp"
+          "id": "1554194070",
+          "titulo": "iPhone 17 Pro Max 256Gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-1554194070",
+          "preco": 6250,
+          "localizacao": "Palhoça, Pagani",
+          "data": "18 de nov, 17:00",
+          "imagem": "https://img.olx.com.br/thumbs700x500/42/422653220752211.webp"
         },
         {
-          "id": "1553818046",
-          "titulo": "Iphone 17 Pro Max 256 gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256-gb-1553818046",
-          "preco": 7200,
-          "localizacao": "Blumenau, Centro",
-          "data": "17 de nov, 18:49",
-          "imagem": "https://img.olx.com.br/thumbs700x500/72/724664225688720.webp"
-        },
-        {
-          "id": "1553163457",
-          "titulo": "iPhone 17 Pro Max 256GB Branco - Impecável, Bateria 100%",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-branco-impecavel-bateria-100-1553163457",
-          "preco": 7490,
-          "localizacao": "Florianópolis, Santa Mônica",
-          "data": "15 de nov, 16:16",
-          "imagem": "https://img.olx.com.br/thumbs700x500/93/937646469101956.webp"
-        },
-        {
-          "id": "1551867448",
-          "titulo": "iphone 17 pro max 1TB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-1tb-1551867448",
-          "preco": 8500,
-          "localizacao": "Itajaí, São João",
-          "data": "10 de nov, 20:25",
-          "imagem": "https://img.olx.com.br/thumbs700x500/68/688647828186347.webp"
+          "id": "1554725229",
+          "titulo": "iPhone 17 Pro Max - 256 GB - Prata (Silver)",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256-gb-prata-silver-1554725229",
+          "preco": 6399,
+          "localizacao": "Brusque, Santa Terezinha",
+          "data": "20 de nov, 18:26",
+          "imagem": "https://img.olx.com.br/thumbs700x500/49/492695344139193.webp"
         },
         {
           "id": "1557694396",
@@ -3088,31 +3765,40 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/20/200674711814112.webp"
         },
         {
-          "id": "1557266914",
-          "titulo": "iphone 17 pro max 512 gb",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-512-gb-1557266914",
-          "preco": 7900,
-          "localizacao": "Balneário Camboriú, Centro",
-          "data": "Ontem, 17:02",
-          "imagem": "https://img.olx.com.br/thumbs700x500/61/611697828612537.webp"
+          "id": "1550436677",
+          "titulo": "iPhone 17 Pro Max 256GB SEMINOVO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-seminovo-1550436677",
+          "preco": 6489,
+          "localizacao": "Biguaçu, Bom Viver",
+          "data": "5 de nov, 09:10",
+          "imagem": "https://img.olx.com.br/thumbs700x500/92/929682948882007.webp"
         },
         {
-          "id": "1557859280",
-          "titulo": "Iphone 17 Pro Max 256GB Laranja NOVO",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-laranja-novo-1557859280",
-          "preco": 7890,
-          "localizacao": "Blumenau, Itoupava Norte",
-          "data": "Ontem, 13:20",
-          "imagem": "https://img.olx.com.br/thumbs700x500/94/945671830851024.webp"
+          "id": "1556960192",
+          "titulo": "iPhone 17 pro Max 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1556960192",
+          "preco": 6499,
+          "localizacao": "Itajaí, Cordeiros",
+          "data": "29 de nov, 08:19",
+          "imagem": "https://img.olx.com.br/thumbs700x500/66/660663821506821.webp"
         },
         {
-          "id": "1551573637",
-          "titulo": "iPhone 17 Pro Max 256GB Laranja ? Estado de Novo",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-laranja-estado-de-novo-1551573637",
-          "preco": 5999,
-          "localizacao": "Florianópolis, Alto Ribeirão",
-          "data": "Ontem, 13:58",
-          "imagem": "https://img.olx.com.br/thumbs700x500/48/480627225723366.webp"
+          "id": "1558508460",
+          "titulo": "iPhone 17 pro max 256giga",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256giga-1558508460",
+          "preco": 6500,
+          "localizacao": "Palhoça, Pinheira",
+          "data": "Hoje, 14:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/47/475630239563282.webp"
+        },
+        {
+          "id": "1555637621",
+          "titulo": "17 Pro Max Laranja",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/17-pro-max-laranja-1555637621",
+          "preco": 6500,
+          "localizacao": "Tubarão, Recife",
+          "data": "24 de nov, 15:44",
+          "imagem": "https://img.olx.com.br/thumbs700x500/67/671690224629892.webp"
         },
         {
           "id": "1557647260",
@@ -3124,58 +3810,220 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/68/689642355758852.webp"
         },
         {
-          "id": "1557315559",
+          "id": "1545443959",
+          "titulo": "iPhone 17 Pro Max 256gb impecável",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-impecavel-1545443959",
+          "preco": 6599,
+          "localizacao": "São José, Kobrasol",
+          "data": "17 de nov, 21:24",
+          "imagem": "https://img.olx.com.br/thumbs700x500/99/998624453686752.webp"
+        },
+        {
+          "id": "1558571693",
+          "titulo": "iphone 17 pro max novo, com caixa original",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-novo-com-caixa-original-1558571693",
+          "preco": 6600,
+          "localizacao": "Florianópolis, Ingleses",
+          "data": "Hoje, 18:41",
+          "imagem": "https://img.olx.com.br/thumbs700x500/20/205618233094694.webp"
+        },
+        {
+          "id": "1552330602",
+          "titulo": "iPhone 17 Pro Max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1552330602",
+          "preco": 6600,
+          "localizacao": "Florianópolis, Balneário",
+          "data": "12 de nov, 12:40",
+          "imagem": "https://img.olx.com.br/thumbs700x500/18/180662347434571.webp"
+        },
+        {
+          "id": "1558247122",
+          "titulo": "17 PRO MAX BARATO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/17-pro-max-barato-1558247122",
+          "preco": 6600,
+          "localizacao": "São José, Areias",
+          "data": "Ontem, 16:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/12/126653231008458.webp"
+        },
+        {
+          "id": "1541932743",
+          "titulo": "iPhone 17 Pro Max 256gb Laranja semi novo - perfeito estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-laranja-semi-novo-perfeito-estado-1541932743",
+          "preco": 6699,
+          "localizacao": "São José, Kobrasol",
+          "data": "28 de nov, 10:59",
+          "imagem": "https://img.olx.com.br/thumbs700x500/10/104689810323180.webp"
+        },
+        {
+          "id": "1546964519",
+          "titulo": "iPhone 17 Pro Max 256gb Azul - Semi novo impecável!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-azul-semi-novo-impecavel-1546964519",
+          "preco": 6699,
+          "localizacao": "São José, Kobrasol",
+          "data": "21 de nov, 20:50",
+          "imagem": "https://img.olx.com.br/thumbs700x500/94/945631333232140.webp"
+        },
+        {
+          "id": "1547634371",
+          "titulo": "iPhone 17 Pro Max 256gb - azul e laranja disponíveis!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-azul-e-laranja-disponiveis-1547634371",
+          "preco": 6699,
+          "localizacao": "São José, Kobrasol",
+          "data": "19 de nov, 22:41",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/584663339320764.webp"
+        },
+        {
+          "id": "1545515715",
+          "titulo": "iPhone 17 Pro Max 256gb laranja semi novo - em até 24x + taxa!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-laranja-semi-novo-em-ate-24x-taxa-1545515715",
+          "preco": 6699,
+          "localizacao": "São José, Kobrasol",
+          "data": "14 de nov, 20:04",
+          "imagem": "https://img.olx.com.br/thumbs700x500/44/441697456294253.webp"
+        },
+        {
+          "id": "1546639363",
+          "titulo": "iPhone 17 Pro Max 256gb Prata - perfeito estado!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-prata-perfeito-estado-1546639363",
+          "preco": 6699,
+          "localizacao": "São José, Kobrasol",
+          "data": "12 de nov, 22:56",
+          "imagem": "https://img.olx.com.br/thumbs700x500/11/112613579063990.webp"
+        },
+        {
+          "id": "1558194945",
+          "titulo": "VENDO IPHONE 17 PRO MAX 256 GB",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/vendo-iphone-17-pro-max-256-gb-1558194945",
+          "preco": 6700,
+          "localizacao": "Joinville, Bom Retiro",
+          "data": "Ontem, 13:01",
+          "imagem": "https://img.olx.com.br/thumbs700x500/46/467604838472416.webp"
+        },
+        {
+          "id": "1550469649",
+          "titulo": "iPhone 17 Pro Max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1550469649",
+          "preco": 6700,
+          "localizacao": "Canelinha",
+          "data": "9 de nov, 11:34",
+          "imagem": "https://img.olx.com.br/thumbs700x500/26/266642826748127.webp"
+        },
+        {
+          "id": "1556933860",
           "titulo": "IPHONE 17 PRO MAX 256GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1557315559",
-          "preco": 6950,
-          "localizacao": "Joinville, Jardim Paraíso",
-          "data": "30 de nov, 17:51",
-          "imagem": "https://img.olx.com.br/thumbs700x500/54/547656581537545.webp"
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1556933860",
+          "preco": 6799,
+          "localizacao": "Blumenau, Salto Weissbach",
+          "data": "29 de nov, 00:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/22/228634234570493.webp"
         },
         {
-          "id": "1557279821",
-          "titulo": "iPhone 17 Pro Max 256GB com garantia 99% ORIGINAL",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-com-garantia-99-original-1557279821",
-          "preco": 7000,
-          "localizacao": "São José, Ipiranga",
-          "data": "30 de nov, 15:39",
-          "imagem": "https://img.olx.com.br/thumbs700x500/62/621651222971425.webp"
+          "id": "1556141209",
+          "titulo": "IPHONE 17 PRO MAX 256GB! 09 MESES GARANTIA APPLE! PARCELO!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-09-meses-garantia-apple-parcelo-1556141209",
+          "preco": 6799,
+          "localizacao": "Biguaçu, Praia João Rosa",
+          "data": "26 de nov, 10:05",
+          "imagem": "https://img.olx.com.br/thumbs700x500/33/338645342320330.webp"
         },
         {
-          "id": "1558012846",
-          "titulo": "iPhone 17 pro Max silver",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-silver-1558012846",
-          "preco": 7950,
-          "localizacao": "Florianópolis, Canasvieiras",
-          "data": "Ontem, 18:04",
-          "imagem": "https://img.olx.com.br/thumbs700x500/13/136637711047046.webp"
+          "id": "1553496042",
+          "titulo": "iPhone 17 Pro Max 256gb na garantia Apple até 07/2027",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-na-garantia-apple-ate-07-2027-1553496042",
+          "preco": 6799,
+          "localizacao": "São José, Kobrasol",
+          "data": "16 de nov, 18:08",
+          "imagem": "https://img.olx.com.br/thumbs700x500/80/805639100690300.webp"
         },
         {
-          "id": "1557118309",
-          "titulo": "iPhone 17 pro Max",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1557118309",
-          "preco": 7000,
-          "localizacao": "São José, Barreiros",
-          "data": "29 de nov, 23:54",
-          "imagem": "https://img.olx.com.br/thumbs700x500/14/142646705231208.webp"
+          "id": "1557471415",
+          "titulo": "iPhone 17 PRO MAX 256gb IMPECÁVEL!",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-impecavel-1557471415",
+          "preco": 6800,
+          "localizacao": "Joinville, Iririú",
+          "data": "1 de dez, 09:40",
+          "imagem": "https://img.olx.com.br/thumbs700x500/50/504620714393838.webp"
         },
         {
-          "id": "1557084258",
-          "titulo": "iPhone 17 Pro Max 512GB Seminovo",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-512gb-seminovo-1557084258",
-          "preco": 7500,
-          "localizacao": "Florianópolis, João Paulo",
-          "data": "29 de nov, 19:33",
-          "imagem": "https://img.olx.com.br/thumbs700x500/61/612665582077622.webp"
+          "id": "1556014677",
+          "titulo": "VENDO IPHONE 17 PRO MAX 256GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/vendo-iphone-17-pro-max-256gb-1556014677",
+          "preco": 6800,
+          "localizacao": "Florianópolis, Jardim Atlântico",
+          "data": "25 de nov, 20:32",
+          "imagem": "https://img.olx.com.br/thumbs700x500/78/780675461541442.webp"
         },
         {
-          "id": "1557487132",
-          "titulo": "IPHONE 17 PRO MAX",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1557487132",
-          "preco": 7000,
+          "id": "1554187847",
+          "titulo": "IPHONE 17 PRO MAX!!!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1554187847",
+          "preco": 6850,
+          "localizacao": "Florianópolis, Trindade",
+          "data": "18 de nov, 16:35",
+          "imagem": "https://img.olx.com.br/thumbs700x500/39/399687223613379.webp"
+        },
+        {
+          "id": "1558520331",
+          "titulo": "IPHONE 17 pro max 256GB SEMI NOVO",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-semi-novo-1558520331",
+          "preco": 6890,
+          "localizacao": "Balneário Camboriú, Nações",
+          "data": "Hoje, 15:07",
+          "imagem": "https://img.olx.com.br/thumbs700x500/41/413651953284619.webp"
+        },
+        {
+          "id": "1555866687",
+          "titulo": "iPhone 17 Pro Max",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-1555866687",
+          "preco": 6890,
+          "localizacao": "Joinville, Iririú",
+          "data": "25 de nov, 10:46",
+          "imagem": "https://img.olx.com.br/thumbs700x500/32/325618226966843.webp"
+        },
+        {
+          "id": "1551517372",
+          "titulo": "iPhone 17 Pro Max laranja 256GB",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-laranja-256gb-1551517372",
+          "preco": 6890,
+          "localizacao": "São José, Areias",
+          "data": "9 de nov, 15:45",
+          "imagem": "https://img.olx.com.br/thumbs700x500/21/218617701739192.webp"
+        },
+        {
+          "id": "1555304544",
+          "titulo": "IPHONE 17 PRO MAX 256gb",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1555304544",
+          "preco": 6899,
+          "localizacao": "Joinville, Aventureiro",
+          "data": "23 de nov, 12:48",
+          "imagem": "https://img.olx.com.br/thumbs700x500/66/663690228141798.webp"
+        },
+        {
+          "id": "1552964150",
+          "titulo": "iPhone 17 Pro Max 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-1552964150",
+          "preco": 6899,
           "localizacao": "Palhoça, Ponte do Imaruim",
-          "data": "1 de dez, 09:50",
-          "imagem": "https://img.olx.com.br/thumbs700x500/43/439675833461439.webp"
+          "data": "14 de nov, 21:30",
+          "imagem": "https://img.olx.com.br/thumbs700x500/92/927601586611969.webp"
+        },
+        {
+          "id": "1551491396",
+          "titulo": "iPhone 17 Pro Max 256gb Silver - Garantia Apple até 17 Agosto 2027!! Oportunidade única!",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-silver-garantia-apple-ate-17-agosto-2027-oportunidade-unica-1551491396",
+          "preco": 6899,
+          "localizacao": "Florianópolis, Coqueiros",
+          "data": "9 de nov, 14:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/86/865680464700118.webp"
+        },
+        {
+          "id": "1558263731",
+          "titulo": "IPHONE 17 PRO MAX 256 ZERO",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256-zero-1558263731",
+          "preco": 6900,
+          "localizacao": "Palhoça, Praia do Sonho",
+          "data": "Ontem, 17:15",
+          "imagem": "https://img.olx.com.br/thumbs700x500/16/167650354927666.webp"
         },
         {
           "id": "1556979099",
@@ -3187,33 +4035,78 @@
           "imagem": "https://img.olx.com.br/thumbs700x500/49/493618108355920.webp"
         },
         {
-          "id": "1556933860",
+          "id": "1553162306",
+          "titulo": "IPhone 17 Pro Max",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-1553162306",
+          "preco": 6900,
+          "localizacao": "Joinville, Anita Garibaldi",
+          "data": "15 de nov, 16:09",
+          "imagem": "https://img.olx.com.br/thumbs700x500/98/982635221416288.webp"
+        },
+        {
+          "id": "1552214578",
+          "titulo": "iPhone 17 pro max 256gb",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-1552214578",
+          "preco": 6900,
+          "localizacao": "São José, Campinas",
+          "data": "12 de nov, 03:04",
+          "imagem": "https://img.olx.com.br/thumbs700x500/60/604686106840461.webp"
+        },
+        {
+          "id": "1551363527",
+          "titulo": "Iphone 17 pro max 256gb completo semi novo",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-completo-semi-novo-1551363527",
+          "preco": 6900,
+          "localizacao": "Palhoça, Bela Vista",
+          "data": "9 de nov, 06:01",
+          "imagem": "https://img.olx.com.br/thumbs700x500/80/809656220540494.webp"
+        },
+        {
+          "id": "1558007723",
+          "titulo": "iPhone 17 Pro Max 256GB - Azul Deep Blue | Impecável",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-azul-deep-blue-impecavel-1558007723",
+          "preco": 6950,
+          "localizacao": "São José, Kobrasol",
+          "data": "2 de dez, 17:44",
+          "imagem": "https://img.olx.com.br/thumbs700x500/27/272657470682514.webp"
+        },
+        {
+          "id": "1557315559",
           "titulo": "IPHONE 17 PRO MAX 256GB",
-          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1556933860",
-          "preco": 6799,
-          "localizacao": "Blumenau, Salto Weissbach",
-          "data": "29 de nov, 00:45",
-          "imagem": "https://img.olx.com.br/thumbs700x500/58/583639705622932.webp"
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-256gb-1557315559",
+          "preco": 6950,
+          "localizacao": "Joinville, Jardim Paraíso",
+          "data": "30 de nov, 17:51",
+          "imagem": "https://img.olx.com.br/thumbs700x500/54/547656581537545.webp"
+        },
+        {
+          "id": "1552188267",
+          "titulo": "iPhone 17 Pro Max 256gb na garantia Apple até 07/2027",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-256gb-na-garantia-apple-ate-07-2027-1552188267",
+          "preco": 6950,
+          "localizacao": "São José, Kobrasol",
+          "data": "11 de nov, 22:42",
+          "imagem": "https://img.olx.com.br/thumbs700x500/51/510603702201193.webp"
         }
       ],
       "anunciosDescartadosPorPreco": [
         {
-          "id": "1557025701",
-          "titulo": "IPHONE 17 PRO MAX - 1 TB",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1-tb-1557025701",
-          "preco": 10550,
-          "localizacao": "Florianópolis, Jurerê",
-          "data": "29 de nov, 14:50",
-          "imagem": "https://img.olx.com.br/thumbs700x500/79/793660829697440.webp"
+          "id": "1558577328",
+          "titulo": "iPhone 17 pro Max",
+          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1558577328",
+          "preco": 4000,
+          "localizacao": "Criciúma, Pio Corrêa",
+          "data": "Hoje, 19:12",
+          "imagem": "https://img.olx.com.br/thumbs700x500/77/773603111122255.webp"
         },
         {
-          "id": "1557024356",
-          "titulo": "IPHONE 17 PRO MAX - 1 TB",
-          "link": "https://sc.olx.com.br/florianopolis-e-regiao/celulares/iphone-17-pro-max-1-tb-1557024356",
-          "preco": 10550,
-          "localizacao": "Florianópolis, Jurerê",
-          "data": "29 de nov, 14:44",
-          "imagem": "https://img.olx.com.br/thumbs700x500/53/534624222689758.webp"
+          "id": "1558327266",
+          "titulo": "iPhone 17 pro Max laranja 256gb de memória bateria 100%",
+          "link": "https://sc.olx.com.br/norte-de-santa-catarina/celulares/iphone-17-pro-max-laranja-256gb-de-memoria-bateria-100-1558327266",
+          "preco": 4900,
+          "localizacao": "Joinville, Centro",
+          "data": "Ontem, 21:57",
+          "imagem": "https://img.olx.com.br/thumbs700x500/58/586671832867992.webp"
         }
       ],
       "anunciosMaisAntigosQue30Dias": [],
